@@ -74,7 +74,7 @@
 			/obj/item/clothing/head/flatcap = 3,
 			/obj/item/clothing/head/beanie = 3,
 			/obj/item/clothing/head/cowboy = 3,
-			/obj/item/clothing/head/trapper = 2,
+			/obj/item/clothing/head/ushanka = 2,
 			/obj/item/clothing/head/hardhat = 2,
 			/obj/item/clothing/head/hardhat/orange = 2,
 			/obj/item/clothing/head/hardhat/dblue = 2,
@@ -445,7 +445,7 @@
 	if(prob(75))
 		r_pocket = pick(/obj/item/flashlight/seclite, /obj/item/assembly/flash/handheld, /obj/item/restraints/handcuffs)
 	if(prob(50))
-		suit_store = pick(/obj/item/gun/energy/sharplite/x12, /obj/item/gun/energy/sharplite/l305)
+		suit_store = pick(/obj/item/gun/energy/sharplite/volt, /obj/item/gun/energy/sharplite/rush)
 	for(var/i = 1 to 3)
 		if(prob(75))
 			backpack_contents += pick_weight(list(

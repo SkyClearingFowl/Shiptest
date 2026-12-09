@@ -1,8 +1,7 @@
 #define JUMP_STATE_OFF 0
 #define JUMP_STATE_CHARGING 1
-#define JUMP_STATE_IONIZING 2
-#define JUMP_STATE_FIRING 3
-#define JUMP_STATE_FINALIZED 4
+#define JUMP_STATE_FIRING 2
+#define JUMP_STATE_FINALIZED 3
 #define JUMP_CHARGE_DELAY (7 SECONDS)
 #define JUMP_CHARGEUP_TIME (1 MINUTES)
 
@@ -32,13 +31,13 @@
 
 /obj/machinery/bluespace_drive/Destroy()
 	if(current_ship)
-		LAZYREMOVE(current_ship.ship_modules, src)
+		if(current_ship.ship_modules[SHIPMODULE_BSDRIVE] == src)
+			current_ship.ship_modules -= SHIPMODULE_BSDRIVE
 		current_ship = null
 	return ..()
 
 #undef JUMP_STATE_OFF
 #undef JUMP_STATE_CHARGING
-#undef JUMP_STATE_IONIZING
 #undef JUMP_STATE_FIRING
 #undef JUMP_STATE_FINALIZED
 #undef JUMP_CHARGE_DELAY

@@ -31,7 +31,7 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line,
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "ai" = (
@@ -136,7 +136,7 @@
 /obj/structure/extinguisher_cabinet/directional/west{
 	pixel_y = 2
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "av" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
@@ -174,9 +174,7 @@
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4{
 	dir = 6
 	},
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
+/obj/machinery/camera/autoname/directional/west,
 /turf/open/floor/plasteel/tech,
 /area/outpost/security/armory)
 "aC" = (
@@ -211,7 +209,7 @@
 /obj/structure/chair/pew{
 	dir = 8
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "aI" = (
 /obj/effect/turf_decal/siding/wood/walnut,
@@ -236,7 +234,7 @@
 	pixel_x = 9;
 	pixel_y = 1
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "aK" = (
 /obj/effect/turf_decal/corner_steel_grid{
@@ -339,8 +337,19 @@
 /area/outpost/crew/library)
 "bb" = (
 /obj/effect/turf_decal/siding/wood/maple,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
+"bc" = (
+/obj/effect/turf_decal/trimline/transparent/blue/filled/line{
+	dir = 1
+	},
+/obj/structure/railing/thin,
+/obj/machinery/light/street{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/hangar/plasteel/dark/clipoutpost,
+/area/outpost/exterior/ocean)
 "bd" = (
 /obj/effect/turf_decal/trimline/opaque/red/line{
 	dir = 8
@@ -348,9 +357,7 @@
 /obj/structure/railing/corner{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
+/obj/machinery/camera/autoname/directional/west,
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/library)
 "be" = (
@@ -457,7 +464,7 @@
 /obj/structure/chair/pew/left{
 	dir = 8
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "bt" = (
 /obj/machinery/door/firedoor/heavy,
@@ -696,9 +703,7 @@
 	},
 /area/outpost/exterior/ocean)
 "cf" = (
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
 "cg" = (
@@ -824,10 +829,10 @@
 /area/outpost/cargo/smeltery)
 "cy" = (
 /obj/structure/rack,
-/obj/item/gun/ballistic/automatic/hmg/skm_lmg/extended{
+/obj/item/gun/ballistic/automatic/hmg/ml3/extended{
 	pixel_x = -4;
 	pixel_y = 2;
-	name = "Decommissioned SKM-24u";
+	name = "Decommissioned ML3";
 	spawn_no_ammo = 1
 	},
 /turf/open/floor/plasteel/dark,
@@ -1033,6 +1038,9 @@
 	layer = 2.1;
 	dir = 8
 	},
+/obj/structure/fluff/arrowsong/wall{
+	dir = 1
+	},
 /turf/open/floor/hangar/clipoutpost{
 	color = "#999999";
 	light_power = 0.7
@@ -1110,7 +1118,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 5
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "dc" = (
 /obj/structure/chair/comfy/grey/directional/east,
@@ -1341,7 +1349,7 @@
 /area/outpost/external)
 "el" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "em" = (
 /obj/effect/turf_decal/industrial/traffic{
@@ -1354,7 +1362,7 @@
 	dir = 1
 	},
 /obj/machinery/light/dim/directional/south,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "eo" = (
 /turf/open/floor/plating/asteroid/waterplanet,
@@ -1451,7 +1459,7 @@
 	},
 /obj/structure/chair/bench/grey/directional/south,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "eB" = (
 /obj/structure/railing/corner{
@@ -1710,8 +1718,8 @@
 /area/outpost/crew/library)
 "fv" = (
 /obj/structure/table/reinforced,
-/obj/machinery/fax/admin/outpost,
 /obj/machinery/light/directional/south,
+/obj/machinery/fax/admin/outpost/arrowsong,
 /turf/open/floor/plasteel/tech/grid,
 /area/outpost/operations)
 "fw" = (
@@ -1764,7 +1772,7 @@
 	pixel_x = 8;
 	list_reagents = null
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "fD" = (
 /obj/structure/catwalk/over,
@@ -1893,9 +1901,7 @@
 "gf" = (
 /obj/structure/rack,
 /obj/item/stack/cable_coil/yellow,
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech,
 /area/outpost/medical)
 "gj" = (
@@ -2303,9 +2309,7 @@
 /area/outpost/exterior/ocean)
 "hC" = (
 /obj/effect/turf_decal/siding/thinplating/dark,
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/plasteel,
 /area/outpost/crew/library)
 "hF" = (
@@ -2383,7 +2387,7 @@
 /area/outpost/external)
 "hQ" = (
 /obj/structure/chair/pew/right,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "hR" = (
 /obj/effect/turf_decal/minutemen/edge{
@@ -2513,7 +2517,7 @@
 /obj/structure/chair/pew/right{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "in" = (
 /obj/machinery/cryopod{
@@ -2645,7 +2649,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark/corner{
 	dir = 1
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /obj/machinery/power/apc/auto_name/directional/north,
 /obj/structure/cable{
 	icon_state = "0-2"
@@ -2716,9 +2720,7 @@
 /obj/structure/railing/thin/corner{
 	dir = 8
 	},
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "iR" = (
@@ -2851,7 +2853,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "jy" = (
 /obj/effect/turf_decal/siding/thinplating{
@@ -2923,9 +2925,7 @@
 /obj/structure/catwalk/over{
 	color = "#999999"
 	},
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
+/obj/machinery/camera/autoname/directional/west,
 /turf/open/water/beach/deep/outpost,
 /area/outpost/exterior/ocean)
 "jO" = (
@@ -3160,7 +3160,7 @@
 "kw" = (
 /obj/structure/chair/bench/grey/directional/east,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "ky" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
@@ -3204,6 +3204,17 @@
 	},
 /turf/open/floor/plasteel/tech,
 /area/outpost/security/armory)
+"kF" = (
+/obj/effect/turf_decal/trimline/transparent/blue/filled/line{
+	dir = 1
+	},
+/obj/structure/railing/thin/corner,
+/obj/machinery/light/street{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/hangar/plasteel/dark/clipoutpost,
+/area/outpost/exterior/ocean)
 "kG" = (
 /obj/structure/catwalk/over{
 	color = "#999999"
@@ -3312,7 +3323,7 @@
 /obj/structure/chair/pew/left{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "lc" = (
 /obj/effect/turf_decal/borderfloorblack{
@@ -3342,7 +3353,7 @@
 /area/outpost/cargo/smeltery)
 "lh" = (
 /obj/structure/table/wood,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "li" = (
 /obj/effect/turf_decal/industrial/traffic{
@@ -3488,7 +3499,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/plasteel/tech,
 /area/outpost/crew/library)
 "lJ" = (
@@ -3927,7 +3938,7 @@
 	pixel_y = 12
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "nd" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
@@ -4223,12 +4234,12 @@
 /area/outpost/hallway/starboard)
 "nT" = (
 /obj/structure/rack,
-/obj/item/gun/ballistic/automatic/assault/skm/cm24{
+/obj/item/gun/ballistic/automatic/assault/fa2/clip{
 	pixel_x = -7;
 	pixel_y = 4;
 	spawn_no_ammo = 1
 	},
-/obj/item/gun/ballistic/automatic/assault/skm{
+/obj/item/gun/ballistic/automatic/assault/fa2{
 	pixel_x = -6;
 	pixel_y = -2;
 	spawn_no_ammo = 1
@@ -4292,9 +4303,7 @@
 /obj/effect/turf_decal/trimline/transparent/orange/warning{
 	dir = 8
 	},
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
+/obj/machinery/camera/autoname/directional/west,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer2{
 	dir = 4
 	},
@@ -4305,9 +4314,7 @@
 /turf/open/floor/plasteel/tech/techmaint,
 /area/outpost/engineering)
 "of" = (
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech/techmaint,
 /area/outpost/exterior/ocean)
 "oi" = (
@@ -4325,7 +4332,7 @@
 	pixel_x = -5
 	},
 /obj/machinery/light/dim/directional/west,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "on" = (
 /obj/effect/turf_decal/industrial/warning{
@@ -4485,7 +4492,7 @@
 /area/outpost/exterior/ocean)
 "oN" = (
 /obj/effect/turf_decal/corner/transparent/blue/diagonal,
-/obj/machinery/medical_kiosk,
+/obj/machinery/autodoc/dark,
 /turf/open/floor/plasteel/white,
 /area/outpost/medical)
 "oP" = (
@@ -4745,6 +4752,16 @@
 /obj/effect/turf_decal/box,
 /turf/open/floor/plasteel/tech,
 /area/outpost/crew/library)
+"pz" = (
+/obj/effect/turf_decal/trimline/transparent/blue/filled/line,
+/obj/structure/railing/thin{
+	dir = 1
+	},
+/obj/machinery/light/street{
+	pixel_y = 19
+	},
+/turf/open/floor/hangar/plasteel/dark/clipoutpost,
+/area/outpost/exterior/ocean)
 "pA" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 8
@@ -4773,16 +4790,12 @@
 /obj/effect/decal/cleanable/vomit,
 /obj/item/trash/energybar,
 /obj/item/trash/can,
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
-/turf/open/floor/suns/hatch/maple,
+/obj/machinery/camera/autoname/directional/west,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "pF" = (
 /obj/machinery/suit_storage_unit/inherit,
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /obj/item/clothing/suit/space/hardsuit/clip_patroller,
 /obj/item/clothing/mask/gas/clip,
 /obj/item/tank/internals/emergency_oxygen/engi,
@@ -4810,15 +4823,10 @@
 /turf/open/water/beach/deep/outpost,
 /area/outpost/external)
 "pI" = (
-/obj/machinery/mineral/processing_unit_console{
-	pixel_x = 1;
-	pixel_y = -21;
-	dir = 1;
-	output_dir = 8;
-	input_dir = 2;
-	machinedir = 8
-	},
 /obj/effect/turf_decal/box,
+/obj/machinery/computer/processing_unit_console/directional/south{
+	dx = -1
+	},
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/outpost/cargo/smeltery)
 "pK" = (
@@ -4862,6 +4870,9 @@
 /obj/structure/sign/poster/random{
 	pixel_y = 32
 	},
+/obj/machinery/light/street{
+	pixel_y = 19
+	},
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "pT" = (
@@ -4869,9 +4880,7 @@
 	dir = 1
 	},
 /obj/structure/railing/thin,
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "pV" = (
@@ -4916,7 +4925,7 @@
 /obj/effect/turf_decal/siding/wood/corner/maple{
 	dir = 4
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "qe" = (
 /obj/machinery/door/airlock/outpost{
@@ -4942,14 +4951,8 @@
 /area/outpost/external)
 "qh" = (
 /obj/effect/turf_decal/corner/transparent/blue/mono,
-/obj/structure/rack,
-/obj/item/newspaper{
-	pixel_x = -4
-	},
-/obj/item/newspaper{
-	pixel_x = 7
-	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
+/obj/machinery/autodoc_vendor,
 /turf/open/floor/plasteel/mono/white,
 /area/outpost/medical)
 "qi" = (
@@ -5471,7 +5474,7 @@
 "rN" = (
 /obj/structure/chair/pew,
 /obj/machinery/light/dim/directional/north,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "rP" = (
 /obj/effect/turf_decal/corner_techfloor_grid{
@@ -6090,7 +6093,7 @@
 /area/outpost/hallway/starboard)
 "uq" = (
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line,
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "uu" = (
@@ -6193,9 +6196,7 @@
 /obj/effect/turf_decal/trimline/opaque/yellow/line{
 	dir = 1
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /obj/item/clothing/mask/gas/inteq,
 /obj/item/tank/internals/emergency_oxygen/engi,
 /turf/open/floor/plasteel/tech/grid,
@@ -6347,6 +6348,16 @@
 	},
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/library)
+"vh" = (
+/obj/structure/railing/thin{
+	dir = 4
+	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
+	},
+/turf/open/floor/plasteel/tech,
+/area/outpost/exterior/ocean)
 "vi" = (
 /obj/structure/platform/industrial_alt/corner/indestructible{
 	dir = 4
@@ -6513,6 +6524,9 @@
 /obj/structure/railing/thin{
 	dir = 5
 	},
+/obj/machinery/light/street{
+	pixel_y = 19
+	},
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "vK" = (
@@ -6606,9 +6620,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech,
 /area/outpost/security/armory)
 "wb" = (
@@ -6656,7 +6668,7 @@
 /obj/structure/chair/bench/grey/directional/east,
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/dim/directional/west,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "wj" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
@@ -6692,7 +6704,7 @@
 /obj/structure/railing/thin{
 	dir = 4
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
 "wq" = (
@@ -6767,9 +6779,7 @@
 	pixel_x = 30;
 	pixel_y = 10
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
 "wA" = (
@@ -6836,9 +6846,7 @@
 	dir = 4
 	},
 /obj/effect/turf_decal/corner/opaque/yellow,
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/canteen)
 "wJ" = (
@@ -7054,14 +7062,14 @@
 	pixel_y = 2
 	},
 /obj/item/cultivator,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "xp" = (
 /obj/structure/closet/secure_closet/armorycage{
 	req_access = null
 	},
-/obj/item/ammo_box/magazine/skm_762_40/extended,
-/obj/item/ammo_box/magazine/skm_762_40/extended,
+/obj/item/ammo_box/magazine/fa2_762_40/extended,
+/obj/item/ammo_box/magazine/fa2_762_40/extended,
 /obj/item/ammo_box/magazine/rottweiler_308_box,
 /obj/item/ammo_box/magazine/f4_308,
 /obj/item/ammo_box/magazine/f4_308,
@@ -7297,6 +7305,13 @@
 	},
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
+"xY" = (
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
+	},
+/turf/open/floor/plasteel/dark,
+/area/outpost/exterior/ocean)
 "xZ" = (
 /obj/machinery/power/apc/auto_name/directional/east,
 /obj/structure/cable{
@@ -7510,7 +7525,7 @@
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line{
 	dir = 1
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/bar)
 "yP" = (
@@ -7568,14 +7583,13 @@
 /turf/open/floor/wood/walnut,
 /area/outpost/crew/bar)
 "yW" = (
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_y = 34;
-	pixel_x = -30
-	},
-/obj/item/radio/intercom/directional/north{
-	pixel_x = -27
-	},
 /obj/effect/decal/cleanable/dirt,
+/obj/machinery/computer/security/telescreen/entertainment/wall/beige/directional/north{
+	pixel_x = -32
+	},
+/obj/item/radio/intercom/directional/west{
+	pixel_y = 34
+	},
 /turf/open/floor/carpet/blue,
 /area/outpost/vacant_rooms)
 "yY" = (
@@ -7855,6 +7869,19 @@
 "zR" = (
 /turf/open/floor/ship/dirt/dark,
 /area/outpost/crew/library)
+"zS" = (
+/obj/effect/turf_decal/trimline/transparent/blue/filled/arrow_ccw{
+	dir = 4
+	},
+/obj/structure/railing/thin{
+	dir = 8
+	},
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -10
+	},
+/turf/open/floor/plasteel/tech,
+/area/outpost/exterior/ocean)
 "zU" = (
 /obj/effect/turf_decal/borderfloorblack,
 /turf/open/floor/plasteel/stairs/right{
@@ -8064,7 +8091,7 @@
 /obj/structure/railing/thin,
 /obj/structure/chair/bench/grey/directional/north,
 /obj/effect/turf_decal/siding/wood/maple,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "AI" = (
 /obj/structure/railing/thin/corner{
@@ -8320,9 +8347,7 @@
 	dir = 9
 	},
 /obj/effect/turf_decal/box,
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/pod/dark,
 /area/outpost/cargo/smeltery)
 "BG" = (
@@ -8341,7 +8366,7 @@
 /turf/open/floor/plasteel/patterned/grid,
 /area/outpost/hallway/starboard)
 "BJ" = (
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/plasteel/dark,
 /area/outpost/exterior/ocean)
 "BM" = (
@@ -8389,7 +8414,7 @@
 /obj/structure/railing/thin/corner{
 	dir = 4
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "BQ" = (
@@ -8472,7 +8497,7 @@
 /obj/structure/railing/thin{
 	dir = 1
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "Ci" = (
@@ -8554,7 +8579,7 @@
 /area/outpost/crew/law_office)
 "Cv" = (
 /obj/structure/dresser,
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/plasteel/tech/grid,
 /area/outpost/crew/lounge)
 "Cy" = (
@@ -8612,6 +8637,10 @@
 /obj/structure/sign/departments/medbay{
 	pixel_x = 31
 	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
+	},
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
 "CI" = (
@@ -8626,9 +8655,7 @@
 	dir = 1
 	},
 /obj/structure/railing/thin/corner,
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "CM" = (
@@ -8731,9 +8758,7 @@
 /obj/effect/turf_decal/corner_techfloor_grid{
 	dir = 6
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /obj/machinery/atmospherics/pipe/manifold/supply/hidden/layer2{
 	dir = 4
 	},
@@ -8900,7 +8925,7 @@
 /obj/structure/railing/thin,
 /obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/chair/bench/grey/directional/north,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "Dp" = (
 /obj/effect/turf_decal/siding/thinplating/dark,
@@ -8957,11 +8982,11 @@
 /obj/structure/guncloset,
 /obj/item/gun/ballistic/shotgun/automatic/bulldog/inteq,
 /obj/item/gun/ballistic/shotgun/automatic/bulldog/inteq,
-/obj/item/gun/ballistic/automatic/smg/skm_carbine/inteq,
-/obj/item/gun/ballistic/automatic/smg/skm_carbine/inteq,
+/obj/item/gun/ballistic/automatic/smg/fa2_carbine/inteq,
+/obj/item/gun/ballistic/automatic/smg/fa2_carbine/inteq,
 /obj/item/gun/ballistic/automatic/hmg/rottweiler,
 /obj/item/gun/ballistic/automatic/marksman/f4/inteq,
-/obj/item/gun/ballistic/automatic/assault/skm/inteq,
+/obj/item/gun/ballistic/automatic/assault/fa2/inteq,
 /obj/effect/turf_decal/trimline/opaque/yellow/line,
 /obj/item/gun/ballistic/automatic/marksman/f90/inteq,
 /turf/open/floor/plasteel/tech,
@@ -9423,6 +9448,19 @@
 	},
 /turf/open/floor/plasteel/patterned/grid,
 /area/outpost/hallway/starboard)
+"ED" = (
+/obj/structure/railing/thin{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/transparent/blue/filled/line{
+	dir = 4
+	},
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -10
+	},
+/turf/open/floor/hangar/plasteel/dark/clipoutpost,
+/area/outpost/exterior/ocean)
 "EG" = (
 /obj/structure/crate_shelf,
 /obj/structure/closet/crate,
@@ -9825,6 +9863,10 @@
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line{
 	dir = 8
 	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
+	},
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "FR" = (
@@ -9960,7 +10002,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 5
 	},
-/obj/machinery/vending/custom,
+/obj/machinery/vending/lottery,
 /turf/open/floor/plasteel/mono,
 /area/outpost/vacant_rooms/office)
 "Gr" = (
@@ -10141,7 +10183,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 6
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "GQ" = (
 /obj/effect/turf_decal/trimline/transparent/blue/filled/arrow_cw,
@@ -10184,9 +10226,7 @@
 	pixel_x = 8;
 	pixel_y = -4
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech,
 /area/outpost/security/armory)
 "GZ" = (
@@ -10324,6 +10364,19 @@
 	},
 /turf/open/floor/plasteel/dark,
 /area/outpost/hallway/starboard)
+"HC" = (
+/obj/effect/turf_decal/trimline/transparent/blue/filled/line{
+	dir = 8
+	},
+/obj/structure/railing/thin{
+	dir = 4
+	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
+	},
+/turf/open/floor/hangar/plasteel/dark/clipoutpost,
+/area/outpost/exterior/ocean)
 "HD" = (
 /obj/structure/table/reinforced,
 /obj/item/paper_bin{
@@ -10451,9 +10504,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
+/obj/machinery/camera/autoname/directional/west,
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/bar)
 "Id" = (
@@ -10488,7 +10539,7 @@
 /area/outpost/cargo/smeltery)
 "Ih" = (
 /obj/structure/chair/pew/left,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "Ii" = (
 /obj/effect/turf_decal/siding/wood/walnut,
@@ -10698,9 +10749,7 @@
 /obj/structure/railing/thin{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
 "IN" = (
@@ -11018,7 +11067,7 @@
 /obj/structure/chair/pew/right{
 	dir = 8
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "JC" = (
 /obj/structure/platform/industrial_alt/indestructible{
@@ -11125,7 +11174,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 4
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "JZ" = (
 /obj/structure/chair/plastic{
@@ -11657,7 +11706,7 @@
 /obj/structure/chair/bench/beige/directional/east{
 	dir = 2
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/plasteel/tech,
 /area/outpost/security/checkpoint)
@@ -11668,7 +11717,7 @@
 /obj/effect/turf_decal/trimline/transparent/orange/warning{
 	dir = 1
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /obj/machinery/atmospherics/pipe/manifold/scrubbers/hidden/layer4{
 	dir = 1
 	},
@@ -11806,6 +11855,10 @@
 	},
 /obj/structure/railing/thin{
 	dir = 5
+	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
 	},
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
@@ -11961,7 +12014,7 @@
 /turf/open/floor/plasteel/tech,
 /area/outpost/security/checkpoint)
 "MN" = (
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "MO" = (
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line,
@@ -12146,6 +12199,19 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/patterned/brushed,
 /area/outpost/crew/bar)
+"Nr" = (
+/obj/effect/turf_decal/trimline/transparent/blue/filled/arrow_ccw{
+	dir = 8
+	},
+/obj/structure/railing/thin{
+	dir = 4
+	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 10
+	},
+/turf/open/floor/plasteel/tech,
+/area/outpost/exterior/ocean)
 "Ns" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/catwalk/over,
@@ -12717,9 +12783,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /obj/structure/fluff/hedge,
 /turf/open/floor/wood/walnut,
 /area/outpost/crew/bar)
@@ -13103,9 +13167,8 @@
 /turf/closed/indestructible/plastitanium/nodiagnonal,
 /area/outpost/operations)
 "QH" = (
-/obj/structure/table/chem,
-/obj/item/stack/medical/gauze/five,
 /obj/effect/turf_decal/corner/transparent/blue/mono,
+/obj/machinery/autodoc/dark,
 /turf/open/floor/plasteel/mono/white,
 /area/outpost/medical)
 "QI" = (
@@ -13531,7 +13594,7 @@
 /obj/effect/turf_decal/trimline/transparent/blue/filled/arrow_cw{
 	dir = 4
 	},
-/obj/machinery/camera/autoname,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "RU" = (
@@ -14176,11 +14239,7 @@
 /area/outpost/hallway/starboard)
 "Ud" = (
 /obj/effect/turf_decal/box,
-/obj/machinery/computer/electrolyzer_console{
-	pixel_y = -20;
-	density = 0;
-	dir = 1
-	},
+/obj/machinery/computer/electrolyzer_console/directional/south,
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/outpost/cargo/smeltery)
 "Ue" = (
@@ -14308,10 +14367,9 @@
 /turf/open/floor/wood/walnut,
 /area/outpost/crew/bar)
 "Ux" = (
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_y = 34
+/obj/item/radio/intercom/directional/north{
+	pixel_x = 11
 	},
-/obj/item/radio/intercom/directional/north,
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 1
 	},
@@ -14321,6 +14379,7 @@
 /obj/effect/turf_decal/trimline/transparent/blue/corner{
 	dir = 8
 	},
+/obj/machinery/computer/security/telescreen/entertainment/wall/beige/directional/north,
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/bar)
 "UA" = (
@@ -14375,9 +14434,7 @@
 	pixel_x = 30;
 	pixel_y = 3
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/tech,
 /area/outpost/exterior/ocean)
 "UJ" = (
@@ -14662,9 +14719,7 @@
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line{
 	dir = 1
 	},
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "VB" = (
@@ -14702,7 +14757,7 @@
 /obj/structure/extinguisher_cabinet/directional/west{
 	pixel_y = 6
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "VJ" = (
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line{
@@ -14724,9 +14779,7 @@
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 4
-	},
+/obj/machinery/camera/autoname/directional/west,
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
 "VQ" = (
@@ -14997,6 +15050,16 @@
 	},
 /turf/open/floor/hangar/plasteel/dark/clipoutpost,
 /area/outpost/exterior/ocean)
+"WJ" = (
+/obj/structure/railing/thin{
+	dir = 8
+	},
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -10
+	},
+/turf/open/floor/plasteel/tech,
+/area/outpost/exterior/ocean)
 "WN" = (
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 4
@@ -15009,9 +15072,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plasteel/patterned/grid,
 /area/outpost/hallway/starboard)
 "WO" = (
@@ -15050,9 +15111,7 @@
 /obj/structure/platform/industrial_alt/indestructible{
 	dir = 8
 	},
-/obj/machinery/camera/autoname{
-	dir = 8
-	},
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/plating{
 	color = "#999999"
 	},
@@ -15200,7 +15259,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "Xk" = (
 /obj/structure/sign/poster/ripped{
@@ -15279,7 +15338,7 @@
 /area/outpost/engineering)
 "Xv" = (
 /obj/effect/turf_decal/siding/wood/corner/maple,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "Xx" = (
 /obj/machinery/photocopier,
@@ -15435,6 +15494,7 @@
 	pixel_x = 26
 	},
 /obj/effect/turf_decal/corner/transparent/blue/mono,
+/obj/item/stack/medical/gauze/five,
 /turf/open/floor/plasteel/mono/white,
 /area/outpost/medical)
 "XT" = (
@@ -15576,7 +15636,7 @@
 /obj/machinery/firealarm/directional/west{
 	pixel_y = -6
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/outpost/crew/lounge)
 "Ym" = (
 /obj/effect/turf_decal/trimline/transparent/blue/line{
@@ -15944,7 +16004,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/outpost/crew/bar)
 "Zx" = (
 /obj/effect/turf_decal/industrial/warning/corner,
@@ -15952,9 +16012,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark/corner{
 	dir = 8
 	},
-/obj/machinery/camera/autoname{
-	dir = 1
-	},
+/obj/machinery/camera/autoname/directional/south,
 /turf/open/floor/plasteel/dark,
 /area/outpost/crew/dorm)
 "Zy" = (
@@ -16006,6 +16064,9 @@
 	},
 /turf/open/floor/plasteel/dark,
 /area/outpost/hallway/starboard)
+"ZJ" = (
+/turf/closed/indestructible/edge,
+/area/space)
 "ZK" = (
 /obj/structure/window/reinforced/fulltile/indestructible,
 /obj/machinery/door/poddoor/shutters/indestructible/preopen{
@@ -16014,13 +16075,7 @@
 /turf/open/floor/plasteel/tech/grid,
 /area/outpost/vacant_rooms/office)
 "ZL" = (
-/obj/structure/rack,
-/obj/item/clothing/neck/poncho/darkblue{
-	pixel_x = 4
-	},
-/obj/item/clothing/neck/poncho/darkblue{
-	pixel_x = -2
-	},
+/obj/machinery/vending/disposable_guns,
 /turf/open/floor/plasteel/mono,
 /area/outpost/vacant_rooms/office)
 "ZM" = (
@@ -16107,129 +16162,132 @@
 /area/outpost/external)
 
 (1,1,1) = {"
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
 "}
 (2,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -16351,8 +16409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (3,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -16474,8 +16534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (4,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -16597,8 +16659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (5,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -16720,8 +16784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (6,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -16843,8 +16909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (7,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -16966,8 +17034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (8,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17089,8 +17159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (9,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17212,8 +17284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (10,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17335,8 +17409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (11,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17458,8 +17534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (12,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17581,8 +17659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (13,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17704,8 +17784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (14,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17827,8 +17909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (15,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -17950,8 +18034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (16,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18073,8 +18159,135 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (17,1,1) = {"
+ZJ
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+ZJ
+"}
+(18,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18196,8 +18409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(18,1,1) = {"
+(19,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18319,8 +18534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(19,1,1) = {"
+(20,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18442,8 +18659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(20,1,1) = {"
+(21,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18565,8 +18784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(21,1,1) = {"
+(22,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18688,8 +18909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(22,1,1) = {"
+(23,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18811,8 +19034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(23,1,1) = {"
+(24,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -18934,8 +19159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(24,1,1) = {"
+(25,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19057,8 +19284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(25,1,1) = {"
+(26,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19180,8 +19409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(26,1,1) = {"
+(27,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19303,8 +19534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(27,1,1) = {"
+(28,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19426,8 +19659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(28,1,1) = {"
+(29,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19549,8 +19784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(29,1,1) = {"
+(30,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19672,8 +19909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(30,1,1) = {"
+(31,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19795,8 +20034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(31,1,1) = {"
+(32,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -19918,8 +20159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(32,1,1) = {"
+(33,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20041,8 +20284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(33,1,1) = {"
+(34,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20111,14 +20356,14 @@ rj
 cY
 SX
 SX
-Lq
-Lq
-EK
-Lq
+xY
 Lq
 EK
 Lq
 Lq
+EK
+Lq
+xY
 SX
 SX
 WF
@@ -20164,8 +20409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(34,1,1) = {"
+(35,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20287,8 +20534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(35,1,1) = {"
+(36,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20410,8 +20659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(36,1,1) = {"
+(37,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20533,8 +20784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(37,1,1) = {"
+(38,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20593,7 +20846,7 @@ Wp
 ry
 ry
 ry
-ry
+ED
 ei
 WF
 Qz
@@ -20656,8 +20909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(38,1,1) = {"
+(39,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20779,8 +21034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(39,1,1) = {"
+(40,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -20902,8 +21159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(40,1,1) = {"
+(41,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -21025,8 +21284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(41,1,1) = {"
+(42,1,1) = {"
+ZJ
 Bg
 Bg
 Bg
@@ -21148,8 +21409,10 @@ Bg
 Bg
 Bg
 Bg
+ZJ
 "}
-(42,1,1) = {"
+(43,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -21271,8 +21534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(43,1,1) = {"
+(44,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -21394,8 +21659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(44,1,1) = {"
+(45,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -21453,9 +21720,9 @@ cv
 nF
 FE
 cY
-uL
+pz
 yF
-lB
+bc
 WF
 rj
 rj
@@ -21517,8 +21784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(45,1,1) = {"
+(46,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -21640,8 +21909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(46,1,1) = {"
+(47,1,1) = {"
+ZJ
 wJ
 wJ
 wJ
@@ -21763,8 +22034,10 @@ wJ
 wJ
 wJ
 wJ
+ZJ
 "}
-(47,1,1) = {"
+(48,1,1) = {"
+ZJ
 qg
 qg
 qg
@@ -21820,19 +22093,19 @@ OQ
 Ec
 Ec
 Wp
-Wp
+WJ
 Wp
 oM
 OF
 dq
+WJ
 Wp
 Wp
 Wp
 Wp
 Wp
 Wp
-Wp
-Wp
+WJ
 AI
 ng
 Pp
@@ -21844,7 +22117,7 @@ In
 Wp
 Wp
 Wp
-Wp
+WJ
 Wp
 Wp
 Ec
@@ -21886,8 +22159,10 @@ dL
 dL
 dL
 dL
+ZJ
 "}
-(48,1,1) = {"
+(49,1,1) = {"
+ZJ
 Xr
 Xr
 Xr
@@ -22009,8 +22284,10 @@ Xr
 Xr
 Xr
 Xr
+ZJ
 "}
-(49,1,1) = {"
+(50,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -22132,8 +22409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(50,1,1) = {"
+(51,1,1) = {"
+ZJ
 Xr
 Xr
 Xr
@@ -22255,8 +22534,10 @@ Xr
 Xr
 Xr
 Xr
+ZJ
 "}
-(51,1,1) = {"
+(52,1,1) = {"
+ZJ
 ZZ
 ZZ
 ZZ
@@ -22312,7 +22593,7 @@ XL
 Ec
 Ec
 wo
-Lf
+vh
 Lf
 Lf
 Lf
@@ -22336,7 +22617,7 @@ qT
 Lf
 Lf
 Lf
-Lf
+vh
 Lf
 IM
 Ec
@@ -22378,8 +22659,10 @@ xj
 xj
 xj
 xj
+ZJ
 "}
-(52,1,1) = {"
+(53,1,1) = {"
+ZJ
 Lo
 Lo
 Lo
@@ -22501,8 +22784,10 @@ Lo
 Lo
 Lo
 Lo
+ZJ
 "}
-(53,1,1) = {"
+(54,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -22624,8 +22909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(54,1,1) = {"
+(55,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -22747,8 +23034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(55,1,1) = {"
+(56,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -22870,8 +23159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(56,1,1) = {"
+(57,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -22993,8 +23284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(57,1,1) = {"
+(58,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23116,8 +23409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(58,1,1) = {"
+(59,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23239,8 +23534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(59,1,1) = {"
+(60,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23362,8 +23659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(60,1,1) = {"
+(61,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23485,8 +23784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(61,1,1) = {"
+(62,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23608,8 +23909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(62,1,1) = {"
+(63,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23731,8 +24034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(63,1,1) = {"
+(64,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23854,8 +24159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(64,1,1) = {"
+(65,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -23977,8 +24284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(65,1,1) = {"
+(66,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24100,8 +24409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(66,1,1) = {"
+(67,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24223,8 +24534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(67,1,1) = {"
+(68,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24346,8 +24659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(68,1,1) = {"
+(69,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24469,8 +24784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(69,1,1) = {"
+(70,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24592,8 +24909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(70,1,1) = {"
+(71,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24715,8 +25034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(71,1,1) = {"
+(72,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24838,8 +25159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(72,1,1) = {"
+(73,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -24961,8 +25284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(73,1,1) = {"
+(74,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25084,8 +25409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(74,1,1) = {"
+(75,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25142,7 +25469,7 @@ mj
 QB
 hr
 hr
-hr
+zS
 hr
 hr
 fa
@@ -25207,8 +25534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(75,1,1) = {"
+(76,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25276,7 +25605,7 @@ Wp
 Wp
 Wp
 Wp
-Wp
+WJ
 Wp
 Wp
 Wp
@@ -25330,8 +25659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(76,1,1) = {"
+(77,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25453,8 +25784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(77,1,1) = {"
+(78,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25530,7 +25863,7 @@ cQ
 cQ
 cQ
 ov
-PW
+kF
 Wc
 tB
 FY
@@ -25576,8 +25909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(78,1,1) = {"
+(79,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25634,7 +25969,7 @@ mj
 nP
 GB
 GB
-GB
+Nr
 GB
 GB
 Uk
@@ -25699,8 +26034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(79,1,1) = {"
+(80,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25822,8 +26159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(80,1,1) = {"
+(81,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -25945,8 +26284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(81,1,1) = {"
+(82,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26068,8 +26409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(82,1,1) = {"
+(83,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26191,8 +26534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(83,1,1) = {"
+(84,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26314,8 +26659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(84,1,1) = {"
+(85,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26437,8 +26784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(85,1,1) = {"
+(86,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26560,8 +26909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(86,1,1) = {"
+(87,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26683,8 +27034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(87,1,1) = {"
+(88,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26758,7 +27111,7 @@ Co
 Co
 Co
 Co
-uL
+pz
 Ty
 cQ
 cQ
@@ -26806,8 +27159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(88,1,1) = {"
+(89,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -26929,8 +27284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(89,1,1) = {"
+(90,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27052,8 +27409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(90,1,1) = {"
+(91,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27175,8 +27534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(91,1,1) = {"
+(92,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27298,8 +27659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(92,1,1) = {"
+(93,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27421,8 +27784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(93,1,1) = {"
+(94,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27544,8 +27909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(94,1,1) = {"
+(95,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27667,8 +28034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(95,1,1) = {"
+(96,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27790,8 +28159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(96,1,1) = {"
+(97,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27913,8 +28284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(97,1,1) = {"
+(98,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -27982,7 +28355,7 @@ qf
 HQ
 NF
 NF
-NF
+HC
 NF
 NF
 wr
@@ -28036,8 +28409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(98,1,1) = {"
+(99,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28159,8 +28534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(99,1,1) = {"
+(100,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28282,8 +28659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(100,1,1) = {"
+(101,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28405,8 +28784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(101,1,1) = {"
+(102,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28528,8 +28909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(102,1,1) = {"
+(103,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28651,8 +29034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(103,1,1) = {"
+(104,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28774,8 +29159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(104,1,1) = {"
+(105,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -28897,8 +29284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(105,1,1) = {"
+(106,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29020,8 +29409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(106,1,1) = {"
+(107,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29143,8 +29534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(107,1,1) = {"
+(108,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29266,8 +29659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
-(108,1,1) = {"
+(109,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29389,131 +29784,10 @@ rj
 rj
 rj
 rj
-"}
-(109,1,1) = {"
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
-rj
+ZJ
 "}
 (110,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29635,8 +29909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (111,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29758,8 +30034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (112,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -29881,8 +30159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (113,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30004,8 +30284,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (114,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30127,8 +30409,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (115,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30250,8 +30534,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (116,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30373,8 +30659,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (117,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30496,8 +30784,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (118,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30619,8 +30909,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (119,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30742,8 +31034,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (120,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30865,8 +31159,10 @@ rj
 rj
 rj
 rj
+ZJ
 "}
 (121,1,1) = {"
+ZJ
 rj
 rj
 rj
@@ -30988,4 +31284,255 @@ rj
 rj
 rj
 rj
+ZJ
+"}
+(122,1,1) = {"
+ZJ
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+rj
+ZJ
+"}
+(123,1,1) = {"
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
+ZJ
 "}

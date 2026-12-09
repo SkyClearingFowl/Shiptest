@@ -8,6 +8,7 @@
 		light_color = COLOR_JUNGLEPLANET_LIGHT;						\
 	}																\
 	/turf/open/floor/##turf_type/jungleplanet/lit {					\
+		can_emit_planet_daylight = TRUE;								\
 		light_power = 0.8;											\
 		light_range = 2;											\
 	}																\
@@ -22,9 +23,7 @@
 	slowdown = 0
 	baseturfs = /turf/open/floor/plating/asteroid/dirt/jungle
 	initial_gas_mix = JUNGLEPLANET_DEFAULT_ATMOS
-	footstep = FOOTSTEP_MUD
-	barefootstep = FOOTSTEP_MUD
-	clawfootstep = FOOTSTEP_MUD
+	turf_footstep_type = FOOTSTEP_MUD
 
 /turf/open/floor/plating/asteroid/dirt/jungle/dark
 	icon_state = "greenerdirt"
@@ -90,6 +89,7 @@
 	light_color = COLOR_JUNGLEPLANET_LIGHT;
 
 /turf/open/floor/plating/moss/jungle/lit
+	can_emit_planet_daylight = TRUE
 	light_range = 2
 	light_power = 0.8
 
@@ -107,27 +107,37 @@ JUNGLE_TURF_HELPER(carpet/royalblack)
 JUNGLE_TURF_HELPER(pod)
 
 JUNGLE_TURF_HELPER(plasteel)
+JUNGLE_TURF_HELPER(plasteel/mono)
 JUNGLE_TURF_HELPER(plasteel/dark)
+JUNGLE_TURF_HELPER(plasteel/mono/dark)
 JUNGLE_TURF_HELPER(plasteel/white)
 
-JUNGLE_TURF_HELPER(plasteel/tech/grid)
-JUNGLE_TURF_HELPER(plasteel/mono/dark)
-
+JUNGLE_TURF_HELPER(plasteel/patterned)
+JUNGLE_TURF_HELPER(plasteel/patterned/cargo_one)
+JUNGLE_TURF_HELPER(plasteel/patterned/ridged)
+JUNGLE_TURF_HELPER(plasteel/patterned/grid)
+JUNGLE_TURF_HELPER(plasteel/patterned/grid/dark)
 JUNGLE_TURF_HELPER(plasteel/patterned/brushed)
 
 JUNGLE_TURF_HELPER(plasteel/freezer)
+JUNGLE_TURF_HELPER(plastic)
+
+JUNGLE_TURF_HELPER(plasteel/tech)
+JUNGLE_TURF_HELPER(plasteel/tech/techmaint)
+JUNGLE_TURF_HELPER(plasteel/tech/grid)
+
+JUNGLE_TURF_HELPER(mineral/titanium/tiled)
 
 JUNGLE_TURF_HELPER(plasteel/stairs)
 JUNGLE_TURF_HELPER(plasteel/stairs/wood)
 
-
 JUNGLE_TURF_HELPER(wood)
-
 JUNGLE_TURF_HELPER(wood/maple)
 JUNGLE_TURF_HELPER(wood/ebony)
 JUNGLE_TURF_HELPER(wood/mahogany)
 
 JUNGLE_TURF_HELPER(engine/hull/interior)
+JUNGLE_TURF_HELPER(engine/hull/reinforced)
 
 //cementcrete
 

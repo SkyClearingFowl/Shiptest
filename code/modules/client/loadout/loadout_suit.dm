@@ -11,6 +11,14 @@
 	display_name = "winter coat"
 	path = /obj/item/clothing/suit/hooded/wintercoat
 
+/datum/gear/suit/parkaclip
+	display_name = "parka, serene sporting"
+	path = /obj/item/clothing/suit/hooded/parka/serene
+
+/datum/gear/suit/parka
+	display_name = "parka, colorable"
+	path = /obj/item/clothing/suit/hooded/parka
+
 //JACKETS
 /datum/gear/suit/jacket
 	subtype_path = /datum/gear/suit/jacket
@@ -54,6 +62,43 @@
 /datum/gear/suit/jacket/navy
 	display_name = "suit jacket, navy"
 	path = /obj/item/clothing/suit/lawyer/navy
+
+/datum/gear/suit/jacket/two_tone
+	display_name = "two tone coat, colorable"
+	path = /obj/item/clothing/suit/jacket/twotone
+
+/datum/gear/suit/jacket/mil_poncho
+	display_name = "military poncho, colorable"
+	path = /obj/item/clothing/suit/jacket/militaryponcho
+
+/datum/gear/suit/toggle/aclf
+	display_name = "ACLF leather jacket"
+	path = /obj/item/clothing/suit/toggle/aclf
+
+/datum/gear/suit/toggle/bikerjacket
+	display_name = "biker jacket, colorable"
+	path = /obj/item/clothing/suit/toggle/biker
+
+/datum/gear/suit/toggle/letterman
+	display_name = "letterman jacket"
+	path = /obj/item/clothing/suit/toggle/letterman
+
+/datum/gear/suit/toggle/letterman_blue
+	display_name = "blue letterman jacket"
+	path = /obj/item/clothing/suit/toggle/letterman_blue
+
+/datum/gear/suit/toggle/letterman_red
+	display_name = "red letterman jacket"
+	path = /obj/item/clothing/suit/toggle/letterman_red
+
+/datum/gear/suit/toggle/letterman_black
+	display_name = "black letterman jacket"
+	path = /obj/item/clothing/suit/toggle/letterman_black
+
+/datum/gear/suit/toggle/capsule
+	display_name = "capsule jacket"
+	path = /obj/item/clothing/suit/toggle/capsule
+	description = "Good for health, bad for education."
 
 /datum/gear/suit/toggle/flight
 	display_name = "flight jacket, colorable"
@@ -107,6 +152,10 @@
 	display_name = "chore jacket, riso-teceian"
 	path = /obj/item/clothing/suit/toggle/chorejacket/teceti
 
+/datum/gear/suit/chorejacketmiski
+	display_name = "chore jacket, miskilamao"
+	path = /obj/item/clothing/suit/toggle/chorejacket/miski
+
 /datum/gear/suit/chorejacket
 	display_name = "chore jacket, colorable"
 	path = /obj/item/clothing/suit/toggle/chorejacket
@@ -135,6 +184,49 @@
 	display_name = "track jacket, colorable"
 	path = /obj/item/clothing/suit/toggle/track
 
+/datum/gear/suit/jacket/starcity
+	display_name = "track jacket, Star City Freight"
+	path = /obj/item/clothing/suit/toggle/track/starcity
+
+/datum/gear/suit/jacket/funnel
+	display_name = "funnel neck jacket, colorable"
+	path = /obj/item/clothing/suit/toggle/funnel
+
+/datum/gear/suit/jacket/clover
+	display_name = "Clover Corp. funnel neck jacket"
+	path = /obj/item/clothing/suit/toggle/funnel/clover
+
+/datum/gear/suit/jacket/range
+	display_name = "range fleece"
+	path = /obj/item/clothing/suit/toggle/fleece
+
+//trenchcoats
+
+/datum/gear/suit/jacket/trenchcoat
+	display_name = "trenchcoat"
+	path = /obj/item/clothing/suit/toggle/trenchcoat
+	description = "A heavy trenchcoat with plenty of pocket space."
+
+/datum/gear/suit/jacket/trenchcoat_noir
+	display_name = "trenchcoat, noir"
+	path = /obj/item/clothing/suit/toggle/trenchcoat/noir
+	description = "A sleek grey trenchcoat perfect for rainy nights with androids."
+
+/datum/gear/suit/jacket/trenchcoat_navy
+	display_name = "trenchcoat, navy"
+	path = /obj/item/clothing/suit/toggle/trenchcoat/navy
+	description = "A sleek grey trenchcoat perfect for rainy nights with androids."
+
+/datum/gear/suit/jacket/trenchcoat_aclf
+	display_name = "trenchcoat, ACLF"
+	path = /obj/item/clothing/suit/toggle/trenchcoat/aclf
+	description = "Wanna look like a tryhard? Believe in the ACLF that much? Try this trenchcoat with their iconography on it."
+
+/datum/gear/suit/jacket/trenchcoat_dm
+	display_name = "trenchcoat, deaf-mute"
+	path = /obj/item/clothing/suit/toggle/trenchcoat/dm
+	description = "Golden buttons, inky fabric, and a roundel. I thought what I'd do was wear this."
+
 //Suspenders
 /datum/gear/suit/suspenders
 	subtype_path = /datum/gear/suit/suspenders
@@ -152,6 +244,10 @@
 	path = /obj/item/clothing/suit/toggle/suspenders/gray
 
 //Misc
+
+/datum/gear/suit/apron
+	display_name = "apron"
+	path = /obj/item/clothing/suit/apron
 
 /datum/gear/suit/labcoat
 	display_name = "labcoat"

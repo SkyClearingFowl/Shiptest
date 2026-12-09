@@ -619,10 +619,7 @@
 	dir = 9
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_x = 0;
-	pixel_y = -25
-	},
+/obj/machinery/computer/security/telescreen/entertainment/wall/beige/directional/south,
 /turf/open/floor/plasteel/tech/techmaint,
 /area/ship/security/prison)
 "iO" = (
@@ -1043,10 +1040,7 @@
 	pixel_x = -1;
 	pixel_y = -3
 	},
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_x = 0;
-	pixel_y = 26
-	},
+/obj/machinery/computer/security/telescreen/entertainment/wall/beige/directional/north,
 /turf/open/floor/carpet,
 /area/ship/crew/canteen)
 "nZ" = (
@@ -2757,8 +2751,8 @@
 /obj/item/ammo_box/magazine/m12g_bulldog/drum/dragon,
 /obj/item/ammo_box/magazine/m57_39_sidewinder,
 /obj/item/ammo_box/magazine/m57_39_sidewinder,
-/obj/item/ammo_box/magazine/m45_cobra,
-/obj/item/ammo_box/magazine/m45_cobra,
+/obj/item/ammo_box/magazine/m10_cobra,
+/obj/item/ammo_box/magazine/m10_cobra,
 /turf/open/floor/plasteel/tech/grid,
 /area/ship/security/armory)
 "JE" = (
@@ -2815,7 +2809,7 @@
 	pixel_x = 2;
 	pixel_y = 0
 	},
-/obj/item/storage/toolbox/ammo/c45{
+/obj/item/storage/toolbox/ammo/c10mm{
 	pixel_x = 6;
 	pixel_y = 11
 	},
@@ -3139,7 +3133,7 @@
 	pixel_x = 14;
 	pixel_y = 0
 	},
-/obj/effect/decal/cleanable/oil/slippery,
+/obj/effect/decal/cleanable/oil,
 /obj/structure/cable/orange{
 	icon_state = "4-6"
 	},

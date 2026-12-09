@@ -64,6 +64,7 @@
 	icon = 'icons/obj/clothing/faction/srm/suits.dmi'
 	mob_overlay_icon = 'icons/mob/clothing/faction/srm/suits.dmi'
 	icon_state = "rouma_med_coat"
+	base_icon_state = "rouma_med_coat"
 	armor = list("melee" = 35, "bullet" = 35, "laser" = 35, "energy" = 40, "bomb" = 25, "bio" = 50, "rad" = 0, "fire" = 50, "acid" = 50, "wound" = 10)
 	supports_variations = KEPORI_VARIATION
 
@@ -200,7 +201,7 @@
 	armor = list("melee" = 60, "bullet" = 60, "laser" = 30, "energy" = 40, "bomb" = 75, "bio" = 100, "rad" = 60, "fire" = 80, "acid" = 100, "wound" = 50)
 	helmettype = /obj/item/clothing/head/helmet/space/hardsuit/security/roumain/elite
 	slowdown = 1.25
-	supports_variations = KEPORI_VARIATION
+	supports_variations = KEPORI_VARIATION | DIGITIGRADE_VARIATION
 
 /obj/item/clothing/head/helmet/space/hardsuit/security/roumain/elite
 	name = "Raska combat hardsuit helmet"

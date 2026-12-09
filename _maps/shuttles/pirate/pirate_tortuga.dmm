@@ -1036,7 +1036,6 @@
 	pixel_y = 10;
 	pixel_x = -1
 	},
-/obj/item/melee/baton/cattleprod/loaded,
 /obj/item/stack/sticky_tape/surgical{
 	pixel_x = 7
 	},
@@ -1047,7 +1046,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/effect/decal/cleanable/oil/slippery,
+/obj/effect/decal/cleanable/oil,
 /turf/open/floor/plating,
 /area/ship/maintenance/aft)
 "jh" = (
@@ -2341,7 +2340,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 8
 	},
 /turf/open/floor/plating,
@@ -3185,7 +3184,7 @@
 /area/ship/cargo)
 "Eu" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/item/book/manual/wiki/ghetto_chemistry{
+/obj/item/book/manual/wiki/sourcing_reagents{
 	pixel_y = 11;
 	pixel_x = -7
 	},
@@ -5166,7 +5165,7 @@
 /turf/open/floor/plating,
 /area/ship/maintenance)
 "Uf" = (
-/obj/structure/salvageable/safe_server,
+/obj/structure/salvageable/server/safe,
 /turf/open/floor/plating{
 	icon_state = "plating_rust"
 	},
@@ -5801,13 +5800,11 @@
 /turf/open/floor/plasteel/tech/techmaint,
 /area/ship/cargo)
 "Zz" = (
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_y = 26
-	},
 /obj/effect/turf_decal/siding/thinplating/dark,
 /obj/effect/turf_decal/borderfloor{
 	dir = 1
 	},
+/obj/machinery/computer/security/telescreen/entertainment/wall/beige/directional/north,
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/crew/canteen)
 "ZC" = (

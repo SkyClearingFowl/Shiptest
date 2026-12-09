@@ -78,6 +78,16 @@
 "ao" = (
 /turf/closed/wall/mineral/titanium,
 /area/ruin/beach/corpo_resort/hotel)
+"ap" = (
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/machinery/door/airlock/maintenance/external{
+	dir = 4;
+	name = "Emplacement"
+	},
+/turf/open/floor/concrete/slab_1,
+/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "aq" = (
 /obj/structure/platform/corner{
 	dir = 4
@@ -89,7 +99,7 @@
 /turf/open/floor/plating/asteroid/dirt/grass/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "at" = (
-/mob/living/simple_animal/hostile/human/ramzi/ranged/runt,
+/mob/living/basic/human/ramzi/ranged/runt,
 /turf/open/floor/carpet/red,
 /area/ruin/beach/corpo_resort/hotel)
 "av" = (
@@ -231,11 +241,9 @@
 	},
 /obj/structure/table/reinforced,
 /obj/item/storage/bag/tray{
-	pixel_x = 0;
 	pixel_y = 4
 	},
 /obj/item/storage/bag/tray{
-	pixel_x = 0;
 	pixel_y = 7
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -261,7 +269,7 @@
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "bc" = (
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 8
 	},
 /turf/open/floor/plating,
@@ -422,7 +430,7 @@
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "bE" = (
-/obj/item/storage/toolbox/ammo/c45,
+/obj/item/storage/toolbox/ammo/c10mm,
 /obj/item/storage/toolbox/ammo/c57,
 /obj/item/storage/toolbox/ammo/c10mm,
 /obj/structure/closet/crate/secure/weapon,
@@ -438,7 +446,7 @@
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "bH" = (
-/mob/living/simple_animal/hostile/human/ramzi/civilian{
+/mob/living/basic/human/ramzi/civilian{
 	wander = 0;
 	dir = 4
 	},
@@ -479,7 +487,7 @@
 /area/ruin/beach/corpo_resort/bar)
 "bN" = (
 /obj/item/chair/plastic,
-/mob/living/simple_animal/hostile/human/ramzi/ranged/space/sniper/sentry{
+/mob/living/basic/human/ramzi/ranged/space/sniper/sentry{
 	dir = 8
 	},
 /turf/open/floor/plating/asteroid/dirt/grass/beach,
@@ -629,7 +637,7 @@
 /obj/effect/turf_decal/techfloor{
 	dir = 8
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/officer/captain,
+/mob/living/basic/human/ramzi/ranged/officer/captain,
 /obj/machinery/button/door{
 	pixel_x = -6;
 	pixel_y = 23;
@@ -649,17 +657,14 @@
 	dir = 4;
 	id = "resort_disposals"
 	},
-/obj/machinery/recycler/deathtrap{
-	desc = "A large crushing machine used to recycle small items inefficiently. There are lights on the side. A warning stamped on the side reads 'NOT ONLY WILL THIS KILL YOU, IT WILL HURT THE ENTIRE TIME YOU'RE DYING.'"
-	},
 /obj/structure/sign/warning{
-	pixel_x = 0;
 	pixel_y = -24
 	},
 /obj/effect/turf_decal/industrial/warning{
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/machinery/recycler,
 /turf/open/floor/plating,
 /area/ruin/beach/corpo_resort/electrical)
 "cw" = (
@@ -746,8 +751,7 @@
 /obj/machinery/light/directional/west,
 /obj/machinery/chem_dispenser/drinks/beer{
 	dir = 1;
-	pixel_x = 1;
-	pixel_y = 6
+	pixel_x = 1
 	},
 /obj/structure/window/reinforced/spawner,
 /obj/effect/decal/cleanable/dirt,
@@ -780,7 +784,6 @@
 	layer = 3.5;
 	paint_colour = "#FF0000";
 	pixel_x = -31;
-	pixel_y = 0;
 	color = "#FF0000"
 	},
 /turf/open/floor/plating/asteroid/dirt/grass/beach,
@@ -975,9 +978,6 @@
 /turf/open/floor/plasteel/patterned,
 /area/ruin/beach/corpo_resort/electrical)
 "dI" = (
-/mob/living/simple_animal/hostile/human/ramzi/melee/runt{
-	dir = 1
-	},
 /obj/effect/turf_decal/warra/old/tile/bottom_left,
 /obj/effect/decal/cleanable/crayon{
 	icon_state = "m";
@@ -1070,7 +1070,7 @@
 	pixel_x = 1;
 	pixel_y = 6
 	},
-/mob/living/simple_animal/hostile/human/ramzi/melee/runt/chef{
+/mob/living/basic/human/ramzi/melee/runt/chef{
 	dir = 4;
 	wander = 0
 	},
@@ -1136,7 +1136,6 @@
 	layer = 3.5;
 	paint_colour = "#FF0000";
 	pixel_x = 33;
-	pixel_y = 0;
 	color = "#FF0000"
 	},
 /turf/open/floor/plating/asteroid/dirt/grass/beach,
@@ -1157,7 +1156,7 @@
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ex" = (
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 8
 	},
 /obj/effect/turf_decal/borderfloor{
@@ -1166,7 +1165,7 @@
 /obj/effect/turf_decal/borderfloor{
 	dir = 8
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/smg/sidewinder/ballistic{
+/mob/living/basic/human/ramzi/ranged/smg/sidewinder/ballistic{
 	dir = 8;
 	wander = 0
 	},
@@ -1194,7 +1193,6 @@
 /obj/item/geiger_counter{
 	scanning = 1;
 	pixel_x = -1;
-	pixel_y = 0;
 	icon_state = "geiger_on_2"
 	},
 /turf/open/floor/plating/asteroid/dirt/beach,
@@ -1216,7 +1214,6 @@
 "eI" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/sign/poster/contraband/lusty_xenomorph{
-	pixel_x = 0;
 	pixel_y = 32
 	},
 /turf/open/floor/wood/ebony,
@@ -1241,9 +1238,7 @@
 /turf/open/floor/wood/maple,
 /area/ruin/beach/corpo_resort/hotel)
 "eU" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/light/directional/south,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
@@ -1369,7 +1364,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/himehabu,
+/mob/living/basic/human/ramzi/ranged/himehabu,
 /turf/open/floor/wood/maple{
 	icon_state = "wood-broken5"
 	},
@@ -1474,9 +1469,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -1517,10 +1510,7 @@
 	pixel_y = 21
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/item/reagent_containers/food/drinks/drinkingglass{
-	pixel_x = 0;
-	pixel_y = 0
-	},
+/obj/item/reagent_containers/food/drinks/drinkingglass,
 /obj/item/reagent_containers/food/drinks/drinkingglass{
 	pixel_x = -9;
 	pixel_y = 5
@@ -1590,9 +1580,7 @@
 /turf/open/floor/plating/rust,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
 "gw" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken3"
 	},
@@ -1698,6 +1686,9 @@
 	},
 /turf/open/floor/plasteel/dark,
 /area/ruin/beach/corpo_resort/hotel)
+"hb" = (
+/turf/closed/wall/concrete/reinforced,
+/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "hc" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
@@ -1710,9 +1701,7 @@
 /turf/open/floor/plasteel/patterned,
 /area/ruin/beach/corpo_resort/electrical)
 "hd" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 9
 	},
@@ -1822,7 +1811,7 @@
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "hI" = (
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 1
 	},
 /turf/open/floor/plasteel/patterned/grid,
@@ -1892,7 +1881,7 @@
 	icon_state = "4-8"
 	},
 /obj/structure/flora/grass/jungle/b,
-/mob/living/simple_animal/hostile/human/ramzi/ranged/smg,
+/mob/living/basic/human/ramzi/ranged/smg,
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ic" = (
@@ -1980,7 +1969,7 @@
 /turf/open/floor/carpet/executive,
 /area/ruin/beach/corpo_resort/hotel)
 "il" = (
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 8
 	},
 /turf/open/floor/plasteel/patterned/grid,
@@ -2028,9 +2017,7 @@
 /turf/open/floor/plasteel,
 /area/ruin/beach/corpo_resort/hotel/rooms/two)
 "iu" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ix" = (
@@ -2102,7 +2089,6 @@
 	layer = 3.5;
 	paint_colour = "#FF0000";
 	pixel_x = 38;
-	pixel_y = 0;
 	color = "#FF0000"
 	},
 /turf/open/floor/wood/birch/beach/lit{
@@ -2138,8 +2124,7 @@
 /obj/machinery/light/directional/east,
 /obj/structure/table/reinforced,
 /obj/item/plate{
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /obj/item/food/meat/slab/meatwheat{
 	name = "the Meal";
@@ -2238,9 +2223,6 @@
 	dir = 1
 	},
 /obj/machinery/door/window/northleft,
-/obj/machinery/computer/security/telescreen/entertainment{
-	pixel_x = -32
-	},
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/button/door{
 	pixel_x = -21;
@@ -2249,6 +2231,7 @@
 	id = "corporate_resort_bar_main_window";
 	dir = 4
 	},
+/obj/machinery/computer/security/telescreen/entertainment/wall/directional/west,
 /turf/open/floor/wood/ebony,
 /area/ruin/beach/corpo_resort/bar)
 "jz" = (
@@ -2322,7 +2305,6 @@
 "jM" = (
 /obj/machinery/shower{
 	dir = 4;
-	pixel_x = 0;
 	pixel_y = -6
 	},
 /obj/effect/turf_decal/steeldecal/steel_decals10{
@@ -2916,13 +2898,6 @@
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/ruin/beach/corpo_resort/staff_dorms)
 "lZ" = (
-/obj/structure/cable,
-/obj/machinery/power/apc/auto_name/directional/east,
-/obj/machinery/light_switch{
-	dir = 8;
-	pixel_x = 19;
-	pixel_y = 12
-	},
 /turf/open/floor/concrete/slab_1,
 /area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "mc" = (
@@ -3106,7 +3081,7 @@
 	dir = 8;
 	pixel_x = -6
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/officer/asp,
+/mob/living/basic/human/ramzi/ranged/officer/asp,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/wood,
 /area/ruin/beach/corpo_resort/bar)
@@ -3116,9 +3091,7 @@
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "nk" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/manifold/supply/hidden/layer2{
 	dir = 1
 	},
@@ -3150,7 +3123,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2,
-/mob/living/simple_animal/hostile/human/ramzi/ranged/cottonmouth,
+/mob/living/basic/human/ramzi/ranged/cottonmouth,
 /obj/machinery/atmospherics/pipe/manifold/scrubbers/hidden/layer4{
 	dir = 8
 	},
@@ -3311,13 +3284,8 @@
 	},
 /turf/open/floor/plasteel/patterned,
 /area/ruin/beach/corpo_resort/electrical)
-"nR" = (
-/turf/open/floor/concrete/slab_1,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "nS" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken5"
 	},
@@ -3352,8 +3320,7 @@
 	},
 /obj/effect/decal/cleanable/crayon{
 	icon_state = "radiation";
-	pixel_x = -3;
-	pixel_y = 0
+	pixel_x = -3
 	},
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
@@ -3369,7 +3336,7 @@
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "om" = (
 /obj/structure/chair/wood,
-/mob/living/simple_animal/hostile/human/ramzi/ranged/smg,
+/mob/living/basic/human/ramzi/ranged/smg,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/wood{
 	icon_state = "wood-broken7"
@@ -3402,7 +3369,7 @@
 /turf/open/floor/plasteel/patterned,
 /area/ruin/beach/corpo_resort/electrical)
 "or" = (
-/mob/living/simple_animal/hostile/human/ramzi/ranged/runt{
+/mob/living/basic/human/ramzi/ranged/runt{
 	dir = 4;
 	wander = 0
 	},
@@ -3459,9 +3426,7 @@
 /turf/open/floor/plasteel/patterned,
 /area/ruin/beach/corpo_resort/electrical)
 "oJ" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
@@ -3613,6 +3578,13 @@
 "pe" = (
 /obj/structure/flora/ausbushes/sparsegrass,
 /obj/structure/closet/l3closet/janitor,
+/obj/item/mop,
+/obj/item/reagent_containers/glass/bucket,
+/obj/item/storage/bag/trash,
+/obj/item/bodybag,
+/obj/item/bodybag,
+/obj/item/clothing/mask/gas,
+/obj/item/tank/internals/emergency_oxygen/double,
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "pg" = (
@@ -3660,9 +3632,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -3676,9 +3646,7 @@
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "pp" = (
 /obj/item/stack/ore/salvage/scraptitanium,
-/obj/effect/turf_decal/corner/opaque/grey{
-	dir = 2
-	},
+/obj/effect/turf_decal/corner/opaque/grey,
 /turf/open/floor/plating,
 /area/ruin/beach/corpo_resort/electrical)
 "pq" = (
@@ -3853,9 +3821,7 @@
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "pX" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 5
@@ -3984,8 +3950,7 @@
 /obj/structure/platform/corner{
 	dir = 4
 	},
-/obj/machinery/camera/autoname{
-	dir = 10;
+/obj/machinery/camera/autoname/directional/south{
 	network = list("resort_power_station")
 	},
 /turf/open/water/beach/underground,
@@ -3994,7 +3959,6 @@
 /obj/machinery/vending/boozeomat/all_access{
 	dir = 4;
 	pixel_x = -15;
-	pixel_y = 0;
 	density = 0
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -4029,7 +3993,7 @@
 	dir = 6
 	},
 /obj/effect/decal/cleanable/dirt,
-/mob/living/simple_animal/hostile/human/ramzi/melee/sledge/engi{
+/mob/living/basic/human/ramzi/melee/sledge/engi{
 	dir = 4
 	},
 /turf/open/floor/plasteel/tech/grid,
@@ -4084,8 +4048,7 @@
 /obj/effect/turf_decal/industrial/warning{
 	dir = 9
 	},
-/obj/machinery/camera/autoname{
-	dir = 10;
+/obj/machinery/camera/autoname/directional/south{
 	network = list("resort_power_station")
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -4136,10 +4099,7 @@
 /turf/open/floor/plating/rust,
 /area/ruin/beach/corpo_resort/bar)
 "ri" = (
-/obj/effect/turf_decal/corner/opaque/grey{
-	pixel_x = 0;
-	pixel_y = 0
-	},
+/obj/effect/turf_decal/corner/opaque/grey,
 /obj/item/wallframe/light_fixture{
 	pixel_x = -2;
 	pixel_y = -11
@@ -4269,7 +4229,7 @@
 /obj/machinery/atmospherics/components/unary/passive_vent/layer2{
 	dir = 4
 	},
-/mob/living/simple_animal/hostile/human/ramzi/melee/hatchet/engi,
+/mob/living/basic/human/ramzi/melee/hatchet/engi,
 /obj/effect/turf_decal/corner/opaque/black/diagonal{
 	dir = 8
 	},
@@ -4292,9 +4252,7 @@
 /turf/open/floor/wood,
 /area/ruin/beach/corpo_resort/bar)
 "rC" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
@@ -4315,12 +4273,10 @@
 /area/ruin/beach/corpo_resort/security)
 "rH" = (
 /obj/structure/mirror{
-	pixel_x = 0;
 	pixel_y = 35;
 	layer = 2.8
 	},
 /obj/structure/sink{
-	pixel_x = 0;
 	pixel_y = 26
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -4334,25 +4290,15 @@
 /obj/effect/turf_decal/trimline/opaque/orange/line{
 	dir = 8
 	},
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 1
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/runt/flapcap{
+/mob/living/basic/human/ramzi/ranged/runt/flapcap{
 	dir = 1;
 	wander = 0
 	},
 /turf/open/floor/plasteel/patterned,
 /area/ruin/beach/corpo_resort/electrical)
-"rL" = (
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
-/obj/machinery/door/airlock/maintenance/external{
-	dir = 4;
-	name = "Emplacement"
-	},
-/turf/open/floor/concrete/slab_1,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "rM" = (
 /obj/structure/hazard/electrical/electrified_water{
 	id = "corpo_resort_geothermal_station"
@@ -4387,9 +4333,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -4406,7 +4350,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/mob/living/simple_animal/hostile/human/ramzi/ranged/runt/flapcap,
+/mob/living/basic/human/ramzi/ranged/runt/flapcap,
 /turf/open/floor/carpet/blue,
 /area/ruin/beach/corpo_resort/office)
 "rR" = (
@@ -4428,8 +4372,7 @@
 "rT" = (
 /obj/machinery/shower{
 	dir = 4;
-	pixel_y = -6;
-	pixel_x = 0
+	pixel_y = -6
 	},
 /obj/effect/turf_decal/steeldecal/steel_decals10{
 	dir = 8
@@ -4566,9 +4509,7 @@
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "st" = (
 /obj/structure/table/wood,
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/computer/security/wooden_tv{
 	pixel_x = 3;
 	pixel_y = 7
@@ -4577,9 +4518,6 @@
 /turf/open/floor/wood/maple,
 /area/ruin/beach/corpo_resort/hotel/rooms/officer)
 "su" = (
-/mob/living/simple_animal/hostile/human/ramzi/ranged/officer/lieutenant{
-	dir = 1
-	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/tech,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
@@ -4597,9 +4535,7 @@
 /turf/open/floor/plasteel,
 /area/ruin/beach/corpo_resort/bar)
 "sx" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken"
 	},
@@ -4696,11 +4632,9 @@
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
 "ta" = (
 /obj/structure/sink{
-	pixel_x = 0;
 	pixel_y = 26
 	},
 /obj/structure/mirror{
-	pixel_x = 0;
 	pixel_y = 35;
 	layer = 2.8
 	},
@@ -4771,8 +4705,7 @@
 "tp" = (
 /obj/structure/toilet{
 	dir = 8;
-	pixel_x = 4;
-	pixel_y = 0
+	pixel_x = 4
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/freezer,
@@ -4939,7 +4872,7 @@
 	icon_state = "1-9"
 	},
 /obj/machinery/atmospherics/pipe/manifold/scrubbers/hidden/layer4,
-/mob/living/simple_animal/hostile/human/ramzi/melee/sawbones{
+/mob/living/basic/human/ramzi/melee/sawbones{
 	wander = 0
 	},
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
@@ -5128,7 +5061,7 @@
 /obj/structure/chair/wood{
 	dir = 4
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/smg{
+/mob/living/basic/human/ramzi/ranged/smg{
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -5150,7 +5083,7 @@
 /obj/effect/turf_decal/corner_steel_grid{
 	dir = 4
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/hydra/dmr/sentry/ballistic,
+/mob/living/basic/human/ramzi/ranged/hydra/dmr/sentry/ballistic,
 /turf/open/floor/plating/rust,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "vc" = (
@@ -5164,8 +5097,7 @@
 	},
 /obj/structure/toilet{
 	dir = 1;
-	pixel_x = 8;
-	pixel_y = 0
+	pixel_x = 8
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small/directional/south,
@@ -5291,7 +5223,7 @@
 /obj/machinery/atmospherics/pipe/manifold/supply/hidden/layer2{
 	dir = 4
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/cottonmouth{
+/mob/living/basic/human/ramzi/ranged/cottonmouth{
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -5348,12 +5280,10 @@
 	pixel_y = 1
 	},
 /obj/structure/mirror{
-	pixel_x = 0;
 	pixel_y = 35;
 	layer = 2.8
 	},
 /obj/structure/sink{
-	pixel_x = 0;
 	pixel_y = 26
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -5387,6 +5317,10 @@
 /obj/effect/turf_decal/techfloor,
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
+"vT" = (
+/obj/structure/barricade/sandbags,
+/turf/open/floor/concrete/slab_1,
+/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "vV" = (
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 4
@@ -5395,10 +5329,6 @@
 	icon_state = "wood-broken3"
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
-"vW" = (
-/obj/structure/barricade/sandbags,
-/turf/open/floor/concrete/slab_1,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "vX" = (
 /obj/structure/chair/stool/bar{
 	dir = 8;
@@ -5561,7 +5491,7 @@
 /turf/open/floor/plasteel/mono,
 /area/ruin/beach/corpo_resort/supply)
 "wI" = (
-/mob/living/simple_animal/hostile/human/ramzi/civilian/towel,
+/mob/living/basic/human/ramzi/civilian/towel,
 /obj/structure/chair/pew/left,
 /obj/structure/platform/wood/corner{
 	dir = 1
@@ -5832,8 +5762,7 @@
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "xS" = (
 /obj/item/circuitboard/machine/griddle{
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/mono,
@@ -5869,9 +5798,7 @@
 /turf/open/floor/plating/asteroid/sand/dense/lit,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ye" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken4"
 	},
@@ -5880,9 +5807,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -5891,7 +5816,6 @@
 	},
 /obj/structure/sign/warning/securearea{
 	dir = 1;
-	pixel_x = 0;
 	pixel_y = -23
 	},
 /turf/open/floor/wood/birch/beach/lit,
@@ -5994,8 +5918,7 @@
 	},
 /obj/structure/toilet{
 	dir = 1;
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /obj/machinery/button/door{
 	id = "corpo_resort_employee_bathroom";
@@ -6070,7 +5993,7 @@
 /turf/open/floor/plasteel,
 /area/ruin/beach/corpo_resort/hotel/rooms/one)
 "yC" = (
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 8
 	},
 /mob/living/basic/hivebot/strong,
@@ -6127,22 +6050,11 @@
 	},
 /turf/open/floor/plasteel,
 /area/ruin/beach/corpo_resort/electrical)
-"yK" = (
-/obj/effect/turf_decal/corner/opaque/white/diagonal{
-	dir = 4
-	},
-/mob/living/simple_animal/hostile/human/ramzi/civilian{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2,
-/turf/open/floor/plasteel,
-/area/ruin/beach/corpo_resort/bar)
 "yQ" = (
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/maintenance/external{
-	dir = 2;
 	name = "Emplacement"
 	},
 /turf/open/floor/concrete/slab_1,
@@ -6184,7 +6096,6 @@
 /obj/structure/table/reinforced,
 /obj/item/radio/intercom/table{
 	pixel_x = -3;
-	pixel_y = 0;
 	dir = 4
 	},
 /obj/effect/turf_decal/trimline/opaque/nsorange/corner{
@@ -6216,10 +6127,15 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/rust,
 /area/ruin/beach/corpo_resort/electrical)
-"zs" = (
-/obj/effect/turf_decal/corner/opaque/red/three_quarters{
-	dir = 2
+"zq" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/cable{
+	icon_state = "4-10"
 	},
+/turf/open/floor/concrete/slab_1,
+/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
+"zs" = (
+/obj/effect/turf_decal/corner/opaque/red/three_quarters,
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/spacevine/dead,
 /turf/open/floor/plasteel/dark,
@@ -6233,15 +6149,10 @@
 /turf/open/floor/plasteel/dark,
 /area/ruin/beach/corpo_resort/security)
 "zv" = (
-/obj/machinery/power/apc/auto_name/directional/north,
-/obj/structure/cable{
-	icon_state = "0-4"
-	},
-/obj/machinery/light_switch{
-	pixel_x = 13;
-	pixel_y = 22
-	},
 /obj/effect/decal/cleanable/dirt,
+/obj/structure/cable{
+	icon_state = "4-10"
+	},
 /turf/open/floor/concrete/slab_1,
 /area/ruin/beach/corpo_resort/ramzi_emplacement)
 "zx" = (
@@ -6284,9 +6195,7 @@
 /turf/open/floor/wood/maple,
 /area/ruin/beach/corpo_resort/hotel/rooms/officer)
 "zH" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/light/small/directional/south,
 /obj/structure/closet/crate/bin,
 /obj/effect/decal/cleanable/dirt,
@@ -6427,7 +6336,7 @@
 	dir = 4
 	},
 /obj/structure/foamedmetal/iron,
-/obj/structure/flippedtable,
+/obj/structure/barricade/directional/flippedtable,
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/railing/thin{
 	dir = 4
@@ -6442,9 +6351,7 @@
 	icon_state = "4-8"
 	},
 /obj/structure/spacevine/weak,
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -6631,9 +6538,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
@@ -6838,7 +6743,6 @@
 	pixel_y = 4
 	},
 /obj/item/towel{
-	pixel_x = 0;
 	pixel_y = -2
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -6910,9 +6814,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -7085,9 +6987,7 @@
 /turf/open/floor/wood,
 /area/ruin/beach/corpo_resort/bar)
 "Di" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
@@ -7184,7 +7084,6 @@
 "Dy" = (
 /obj/machinery/shower{
 	dir = 8;
-	pixel_x = 0;
 	pixel_y = 14
 	},
 /obj/machinery/door/window/southright,
@@ -7216,7 +7115,7 @@
 /obj/structure/chair/wood{
 	dir = 8
 	},
-/mob/living/simple_animal/hostile/human/ramzi/civilian{
+/mob/living/basic/human/ramzi/civilian{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -7255,7 +7154,7 @@
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "DQ" = (
 /obj/structure/chair/wood,
-/mob/living/simple_animal/hostile/human/ramzi/melee/hatchet,
+/mob/living/basic/human/ramzi/melee/hatchet,
 /turf/open/floor/wood,
 /area/ruin/beach/corpo_resort/bar)
 "DR" = (
@@ -7455,9 +7354,7 @@
 /turf/open/floor/plating/asteroid/sand/dense/lit,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "EC" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
@@ -7497,9 +7394,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 8
 	},
@@ -7526,7 +7421,7 @@
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer1{
 	dir = 8
 	},
-/mob/living/simple_animal/hostile/human/ramzi/civilian,
+/mob/living/basic/human/ramzi/civilian,
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
 "EP" = (
@@ -7603,7 +7498,6 @@
 	pixel_y = -2
 	},
 /obj/item/mecha_parts/mecha_equipment/drill{
-	pixel_x = 0;
 	pixel_y = 9
 	},
 /turf/open/floor/plasteel/telecomms_floor,
@@ -7615,7 +7509,6 @@
 /area/ruin/beach/corpo_resort/electrical)
 "Fb" = (
 /obj/item/stack/ore/salvage/scrapmetal{
-	pixel_x = 0;
 	pixel_y = -7
 	},
 /obj/item/stack/ore/salvage/scrapmetal{
@@ -7709,8 +7602,7 @@
 /obj/structure/window/reinforced/spawner/north,
 /obj/structure/table/wood/reinforced,
 /obj/item/chair/stool/bar{
-	pixel_x = 3;
-	pixel_y = 0
+	pixel_x = 3
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/wood/ebony,
@@ -7846,8 +7738,7 @@
 "Gh" = (
 /obj/structure/toilet{
 	dir = 8;
-	pixel_x = 4;
-	pixel_y = 0
+	pixel_x = 4
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/freezer,
@@ -7866,9 +7757,13 @@
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
 "Gr" = (
 /obj/machinery/porta_turret/ruin/ramzi/light{
-	dir = 10
+	dir = 10;
+	power_flags = 2
 	},
 /obj/effect/turf_decal/box/white,
+/obj/structure/cable{
+	icon_state = "0-5"
+	},
 /turf/open/floor/concrete/slab_1,
 /area/ruin/beach/corpo_resort/ramzi_emplacement)
 "Gu" = (
@@ -7876,7 +7771,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/closet/secure_closet/brig/wall/directional/south,
+/obj/structure/closet/secure_closet/wall/directional/south,
 /turf/open/floor/plasteel/dark,
 /area/ruin/beach/corpo_resort/security)
 "Gw" = (
@@ -7939,24 +7834,16 @@
 /turf/open/floor/plating/asteroid/sand/dense/lit,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "GT" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken2"
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
-"GV" = (
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/concrete/slab_1,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "GY" = (
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/manifold4w/supply/hidden/layer2,
 /turf/open/floor/wood/maple,
@@ -8020,7 +7907,7 @@
 /turf/open/floor/plating/rust,
 /area/ruin/beach/corpo_resort/electrical)
 "Hl" = (
-/obj/item/storage/toolbox/ammo/c45{
+/obj/item/storage/toolbox/ammo/c10mm{
 	pixel_x = 15;
 	pixel_y = 7
 	},
@@ -8181,8 +8068,7 @@
 	pixel_y = 4
 	},
 /obj/item/ammo_box/magazine/m10mm_ringneck{
-	pixel_x = 3;
-	pixel_y = 0
+	pixel_x = 3
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
@@ -8244,9 +8130,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/corner/maple{
 	dir = 1
 	},
@@ -8331,7 +8215,7 @@
 /obj/machinery/atmospherics/components/unary/passive_vent/layer2{
 	dir = 4
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/himehabu{
+/mob/living/basic/human/ramzi/ranged/himehabu{
 	dir = 4
 	},
 /obj/machinery/light/small/directional/north,
@@ -8443,9 +8327,7 @@
 /turf/open/floor/plasteel/patterned/cargo_one,
 /area/ruin/beach/corpo_resort/supply)
 "IP" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
@@ -8497,7 +8379,6 @@
 "IZ" = (
 /obj/machinery/shower{
 	dir = 4;
-	pixel_x = 0;
 	pixel_y = -6
 	},
 /obj/effect/turf_decal/steeldecal/steel_decals10{
@@ -8594,7 +8475,6 @@
 	pixel_y = 32
 	},
 /obj/structure/sink{
-	pixel_x = 0;
 	pixel_y = 26
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -8610,9 +8490,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/table/wood/reinforced,
 /turf/open/floor/wood/maple,
 /area/ruin/beach/corpo_resort/hotel)
@@ -8675,9 +8553,7 @@
 /turf/open/floor/wood/beach/lit,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "JQ" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
@@ -8779,9 +8655,7 @@
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "Km" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
@@ -9056,7 +8930,7 @@
 /turf/open/floor/wood/maple,
 /area/ruin/beach/corpo_resort/hotel)
 "LF" = (
-/mob/living/simple_animal/hostile/human/ramzi/ranged/runt/flapcap{
+/mob/living/basic/human/ramzi/ranged/runt/flapcap{
 	dir = 1;
 	wander = 0
 	},
@@ -9104,8 +8978,7 @@
 /area/ruin/beach/corpo_resort/hotel/rooms/two)
 "LN" = (
 /obj/item/wallframe/apc{
-	pixel_x = 20;
-	pixel_y = 0
+	pixel_x = 20
 	},
 /obj/effect/turf_decal/corner_steel_grid{
 	dir = 8
@@ -9125,9 +8998,7 @@
 /turf/open/floor/plating/rust,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "LO" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken7"
 	},
@@ -9345,9 +9216,7 @@
 /turf/open/floor/plating/rust,
 /area/ruin/beach/corpo_resort/electrical)
 "MV" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit{
 	icon_state = "wood-broken6"
 	},
@@ -9447,9 +9316,7 @@
 /turf/open/floor/plating/asteroid/dirt/grass/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ND" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
@@ -9463,9 +9330,7 @@
 	icon_state = "4-8"
 	},
 /obj/structure/spacevine/weak,
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -9565,6 +9430,10 @@
 /obj/structure/flora/junglebush,
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
+"Ob" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/slab_1,
+/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "Oc" = (
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
@@ -9651,7 +9520,7 @@
 /obj/machinery/light/broken/directional/south,
 /obj/effect/decal/cleanable/dirt,
 /obj/item/clothing/head/warra/cap/janitor,
-/obj/item/clothing/under/warra/janitor,
+/obj/item/clothing/under/warra/assistant/janitor,
 /turf/open/floor/plasteel/mono,
 /area/ruin/beach/corpo_resort/staff_dorms)
 "Ou" = (
@@ -9745,9 +9614,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 8
 	},
@@ -9809,9 +9676,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -9876,9 +9741,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "5-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/manifold/supply/hidden/layer2{
 	dir = 1
 	},
@@ -9934,9 +9797,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/structure/table/wood/reinforced,
 /turf/open/floor/wood/maple{
 	icon_state = "wood-broken7"
@@ -10020,13 +9881,6 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/plasteel/patterned/cargo_one,
 /area/ruin/beach/corpo_resort/supply)
-"PZ" = (
-/obj/structure/cable{
-	icon_state = "2-4"
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/concrete/slab_1,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "Qa" = (
 /obj/structure/hazard/electrical/conduit/exposed_wires_stun{
 	id = "corpo_resort_geothermal_station";
@@ -10091,10 +9945,7 @@
 /obj/structure/cable{
 	icon_state = "2-5"
 	},
-/obj/structure/table/reinforced{
-	pixel_x = 0;
-	pixel_y = 0
-	},
+/obj/structure/table/reinforced,
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/plasteel/telecomms_floor,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
@@ -10172,13 +10023,9 @@
 /obj/item/ammo_box/magazine/m10mm_cottonmouth,
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
-"QG" = (
-/turf/closed/wall/concrete/reinforced,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "QH" = (
 /obj/item/ammo_casing/spent/big_brass{
-	pixel_x = -7;
-	pixel_y = 0
+	pixel_x = -7
 	},
 /obj/item/ammo_casing/spent/big_brass{
 	pixel_x = 5;
@@ -10215,8 +10062,7 @@
 /area/ruin/beach/corpo_resort/ramzi_tent)
 "QT" = (
 /obj/structure/salvageable/machine{
-	pixel_x = 4;
-	pixel_y = 0
+	pixel_x = 4
 	},
 /obj/structure/filingcabinet{
 	pixel_x = -10;
@@ -10577,7 +10423,6 @@
 "Ss" = (
 /obj/machinery/shower{
 	dir = 8;
-	pixel_x = 0;
 	pixel_y = 14
 	},
 /obj/machinery/door/window/southright,
@@ -10622,8 +10467,7 @@
 	pixel_y = 14
 	},
 /obj/item/plate{
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /obj/item/food/meat/slab/meatwheat{
 	name = "the Meal";
@@ -10632,17 +10476,14 @@
 	pixel_y = 5
 	},
 /obj/item/food/meat/crab{
-	pixel_x = -2;
-	pixel_y = 0
+	pixel_x = -2
 	},
 /turf/open/floor/wood,
 /area/ruin/beach/corpo_resort/bar)
 "SJ" = (
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2,
 /obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/trimline/opaque/nsorange/line{
-	dir = 2
-	},
+/obj/effect/turf_decal/trimline/opaque/nsorange/line,
 /obj/effect/turf_decal/trimline/opaque/nsorange/corner{
 	dir = 1
 	},
@@ -10674,9 +10515,7 @@
 	},
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ST" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
@@ -10694,8 +10533,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/chem_dispenser/drinks{
 	dir = 1;
-	pixel_x = -4;
-	pixel_y = 6
+	pixel_x = -4
 	},
 /turf/open/floor/wood/ebony,
 /area/ruin/beach/corpo_resort/bar)
@@ -10781,12 +10619,10 @@
 	pixel_y = 4
 	},
 /obj/item/food/ration/side/beef_sticks{
-	pixel_x = 14;
-	pixel_y = 0
+	pixel_x = 14
 	},
 /obj/item/food/ration/condiment/chunky_peanut_butter{
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /turf/open/floor/wood{
 	icon_state = "wood-broken5"
@@ -10873,9 +10709,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -10895,7 +10729,7 @@
 /area/ruin/beach/corpo_resort/bar)
 "TP" = (
 /obj/structure/hazard/spray/steam/safe,
-/obj/machinery/camera/autoname{
+/obj/machinery/camera/autoname/directional/north{
 	network = list("resort_power_station")
 	},
 /obj/item/ammo_casing/spent/rifle_steel,
@@ -10959,7 +10793,7 @@
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "TY" = (
-/obj/structure/flippedtable{
+/obj/structure/barricade/directional/flippedtable{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -10974,20 +10808,10 @@
 	},
 /obj/structure/fluff/ladder{
 	layer = 3.09;
-	pixel_x = 0;
 	pixel_y = 4
 	},
 /turf/open/water/beach/underground,
 /area/ruin/beach/corpo_resort/electrical)
-"Ua" = (
-/obj/structure/chair/wood{
-	dir = 1
-	},
-/mob/living/simple_animal/hostile/human/ramzi/melee/runt{
-	dir = 1
-	},
-/turf/open/floor/wood,
-/area/ruin/beach/corpo_resort/bar)
 "Ud" = (
 /obj/structure/spacevine/weak,
 /turf/open/floor/plating/rust,
@@ -11021,6 +10845,17 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/patterned/cargo_one,
 /area/overmap_encounter/planetoid/beachplanet/explored)
+"Uj" = (
+/obj/machinery/porta_turret/ruin/ramzi/light{
+	dir = 10;
+	power_flags = 2
+	},
+/obj/effect/turf_decal/box/white,
+/obj/structure/cable{
+	icon_state = "0-5"
+	},
+/turf/open/floor/concrete/slab_1,
+/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "Uk" = (
 /obj/structure/platform,
 /obj/structure/platform{
@@ -11032,7 +10867,7 @@
 /turf/open/water/beach/underground,
 /area/ruin/beach/corpo_resort/electrical)
 "Um" = (
-/mob/living/simple_animal/hostile/human/ramzi/ranged/runt{
+/mob/living/basic/human/ramzi/ranged/runt{
 	dir = 4;
 	wander = 0
 	},
@@ -11079,8 +10914,7 @@
 	},
 /obj/structure/toilet{
 	dir = 1;
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
@@ -11156,8 +10990,7 @@
 	pixel_y = 4
 	},
 /obj/item/weaponcrafting/receiver{
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /obj/item/weaponcrafting/receiver{
 	pixel_x = 7;
@@ -11243,10 +11076,8 @@
 /turf/open/floor/plating/asteroid/dirt/grass/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "UW" = (
-/obj/structure/flippedtable{
-	dir = 8;
-	icon_state = "wood_table";
-	table_type = /obj/structure/table/wood
+/obj/structure/barricade/directional/flippedtable/wood{
+	dir = 8
 	},
 /obj/effect/turf_decal/siding/wood{
 	dir = 9
@@ -11261,9 +11092,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/item/ammo_casing/spent/pistol_steel,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 8
@@ -11351,13 +11180,6 @@
 	},
 /turf/open/water/beach/underground,
 /area/ruin/beach/corpo_resort/electrical)
-"Vu" = (
-/obj/machinery/porta_turret/ruin/ramzi/light{
-	dir = 10
-	},
-/obj/effect/turf_decal/box/white,
-/turf/open/floor/concrete/slab_1,
-/area/ruin/beach/corpo_resort/ramzi_emplacement/west)
 "Vv" = (
 /obj/effect/mob_spawn/human/corpse/ramzi/engi,
 /obj/structure/closet/body_bag,
@@ -11686,7 +11508,7 @@
 	dir = 5
 	},
 /obj/structure/chair/sofa/brown/old/left/directional/south,
-/mob/living/simple_animal/hostile/human/ramzi/civilian/runt/flapcap{
+/mob/living/basic/human/ramzi/civilian/runt/flapcap{
 	wander = 0
 	},
 /turf/open/floor/wood,
@@ -11723,9 +11545,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 1
 	},
@@ -11762,9 +11582,7 @@
 /turf/open/floor/plasteel/dark,
 /area/ruin/beach/corpo_resort/office)
 "WR" = (
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
@@ -11784,9 +11602,7 @@
 /area/ruin/beach/corpo_resort/hotel)
 "WU" = (
 /obj/structure/railing/wood,
-/obj/effect/turf_decal/siding/wood/maple{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/maple,
 /turf/open/floor/wood/birch/beach/lit,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "WW" = (
@@ -11859,9 +11675,7 @@
 	pixel_x = 32
 	},
 /obj/machinery/atmospherics/components/unary/passive_vent/layer2,
-/obj/effect/turf_decal/siding/wood/ebony{
-	dir = 2
-	},
+/obj/effect/turf_decal/siding/wood/ebony,
 /turf/open/floor/concrete/slab_1,
 /area/ruin/beach/corpo_resort/ramzi_tent)
 "Xm" = (
@@ -11885,12 +11699,10 @@
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "Xq" = (
 /obj/structure/mirror{
-	pixel_x = 0;
 	pixel_y = 35;
 	layer = 2.8
 	},
 /obj/structure/sink{
-	pixel_x = 0;
 	pixel_y = 26
 	},
 /obj/effect/decal/cleanable/dirt,
@@ -11962,7 +11774,7 @@
 /obj/item/melee/classic_baton/telescopic,
 /obj/item/restraints/handcuffs,
 /obj/item/gun/energy/disabler,
-/obj/item/gun/energy/sharplite/x12/empty_cell,
+/obj/item/gun/energy/sharplite/volt/empty_cell,
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "XM" = (
@@ -12079,8 +11891,7 @@
 	dir = 1
 	},
 /obj/machinery/door/airlock/freezer{
-	name = "Bathroom";
-	dir = 2
+	name = "Bathroom"
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel,
@@ -12154,9 +11965,7 @@
 /obj/machinery/atmospherics/components/unary/portables_connector/visible{
 	dir = 1
 	},
-/obj/effect/turf_decal/corner_techfloor_grid{
-	dir = 2
-	},
+/obj/effect/turf_decal/corner_techfloor_grid,
 /turf/open/floor/plating/rust,
 /area/ruin/beach/corpo_resort/ramzi_shuttle)
 "YB" = (
@@ -12486,7 +12295,7 @@
 /turf/open/floor/plasteel/patterned/cargo_one,
 /area/ruin/beach/corpo_resort/supply)
 "ZS" = (
-/mob/living/simple_animal/hostile/human/ramzi/melee/hatchet/engi,
+/mob/living/basic/human/ramzi/melee/hatchet/engi,
 /turf/open/floor/plating/asteroid/dirt/beach,
 /area/overmap_encounter/planetoid/beachplanet/explored)
 "ZT" = (
@@ -13314,9 +13123,9 @@ Rv
 RD
 FJ
 XN
-QG
-vW
-vW
+hb
+vT
+vT
 Ov
 zX
 zX
@@ -13392,8 +13201,8 @@ vx
 xe
 XN
 Fl
-nR
-Vu
+lZ
+Uj
 aE
 Rl
 nu
@@ -13468,10 +13277,10 @@ yX
 Oo
 aO
 XN
-GV
-PZ
+Ob
+zq
 lZ
-vW
+vT
 VU
 iu
 hv
@@ -13545,10 +13354,10 @@ Zt
 ae
 xL
 XN
-QG
-rL
-QG
-QG
+hb
+ap
+hb
+hb
 PP
 iu
 lu
@@ -16414,7 +16223,7 @@ yE
 nT
 sw
 ES
-yK
+ES
 dX
 Fk
 ho
@@ -16952,7 +16761,7 @@ LJ
 hx
 tm
 mt
-Ua
+nD
 qW
 qW
 DQ

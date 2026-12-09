@@ -986,7 +986,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
-/mob/living/simple_animal/hostile/human/ramzi/ranged/space/stormtrooper/shotgun,
+/mob/living/basic/human/ramzi/ranged/space/stormtrooper/shotgun,
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4{
 	dir = 4;
 	color = "#FF0000"
@@ -1130,7 +1130,7 @@
 /area/ruin/space/has_grav/refuelingpost/infirmary)
 "kq" = (
 /obj/structure/closet/wall/red/directional/west,
-/obj/item/gun/energy/sharplite/x46,
+/obj/item/gun/energy/sharplite/amperage,
 /obj/item/stock_parts/cell/gun/sharplite/plus,
 /obj/item/gun/ballistic/automatic/pistol/challenger,
 /obj/item/ammo_box/magazine/co9mm,

@@ -1,7 +1,6 @@
 /*
  * OUTFIT DATUMS THAT NEED MAKING:
  * Research Director
- * Medical Director
 */
 
 /datum/outfit/job/warra
@@ -42,7 +41,7 @@
 
 	accessory = /obj/item/clothing/accessory/medal/gold/captain
 
-	chameleon_extras = list(/obj/item/gun/energy/sharplite/x12, /obj/item/stamp/captain)
+	chameleon_extras = list(/obj/item/gun/energy/sharplite/volt, /obj/item/stamp/captain)
 
 
 /datum/outfit/job/warra/captain/ns
@@ -72,7 +71,6 @@
 	neck = null
 	l_hand = null
 	belt = null
-	backpack_contents = null
 
 /datum/outfit/job/warra/captain/ns/empty
 	name = "Makosso-Warra - Captain (N+S Logistics) (Naked)"
@@ -126,7 +124,6 @@
 	gloves = null
 	neck = null
 	belt = null
-	backpack_contents = null
 
 /datum/outfit/job/warra/captain/centcom
 	name = "Makosso-Warra - Captain (Central Command)"
@@ -163,7 +160,7 @@
 	courierbag = /obj/item/storage/backpack/messenger/com
 
 	chameleon_extras = list(
-						/obj/item/gun/energy/sharplite/x12,
+						/obj/item/gun/energy/sharplite/volt,
 						/obj/item/stamp/warra/officer,
 						)
 
@@ -207,7 +204,20 @@
 
 	implants = list(/obj/item/implant/mindshield)
 
-	chameleon_extras = list(/obj/item/gun/energy/sharplite/x01, /obj/item/stamp/hos)
+	chameleon_extras = list(/obj/item/gun/energy/sharplite/yari, /obj/item/stamp/hos)
+
+/datum/outfit/job/warra/hos/empty
+	name = "Makosso-Warra - Head of Security (Naked)"
+
+	belt = null
+	suit = null
+	alt_suit = null
+	gloves = null
+	head = null
+	glasses = null
+	r_pocket = null
+	l_pocket = null
+	backpack_contents = null
 
 /datum/outfit/job/warra/hos/vi
 	name = "Makosso-Warra - Vigilitas Sergeant"
@@ -420,6 +430,15 @@
 	box = /obj/item/storage/box/survival/engineer
 	chameleon_extras = /obj/item/stamp/ce
 
+/datum/outfit/job/warra/ce/empty
+	name = "Makosso-Warra - Chief Engineer - Naked"
+	jobtype = /datum/job/chief_engineer
+	job_icon = "chiefengineer"
+
+	belt = null
+	dcoat = null
+	head = null
+
 // Atmos Tech
 /datum/outfit/job/warra/atmos
 	name = "Makosso-Warra - Atmos Tech"
@@ -576,32 +595,36 @@
 	r_pocket = null
 	backpack_contents = null
 
-// Cargo Tech
-/datum/outfit/job/warra/cargo_tech
-	name = "Makosso-Warra - Cargo Tech"
-	jobtype = /datum/job/cargo_tech
-	job_icon = "cargotechnician"
+// Medical //
 
-	belt = /obj/item/pda/cargo
-	ears = /obj/item/radio/headset/headset_cargo
-	head = /obj/item/clothing/head/warra/cap/supply
-	uniform = /obj/item/clothing/under/warra/supply
-	dcoat = /obj/item/clothing/suit/hooded/wintercoat/cargo
-	backpack_contents = list(/obj/item/modular_computer/tablet/preset/cargo=1)
+// Medical Director
+/datum/outfit/job/warra/cmo
+	name = "Makosso-Warra - Medical Director"
+	job_icon = "chiefmedicalofficer"
+	jobtype = /datum/job/cmo
 
-/datum/outfit/job/warra/cargo_tech/empty
-	name = "Makosso-Warra - Cargo Tech (Naked)"
-	jobtype = /datum/job/cargo_tech
-	job_icon = "cargotechnician"
+	belt = /obj/item/pda/medical
+	ears = /obj/item/radio/headset/headset_med
+	head = /obj/item/clothing/head/warra/surgical/blue
+	uniform = /obj/item/clothing/under/warra/medical/director
+	shoes = /obj/item/clothing/shoes/sneakers/white
+	suit =  /obj/item/clothing/suit/toggle/labcoat/warra/blue
+	alt_suit = /obj/item/clothing/suit/warra/medical_smock
+	dcoat = /obj/item/clothing/suit/hooded/wintercoat/medical
+
+	backpack = /obj/item/storage/backpack/medic
+	satchel = /obj/item/storage/backpack/satchel/med
+	duffelbag = /obj/item/storage/backpack/duffelbag/med
+	courierbag = /obj/item/storage/backpack/messenger/med
+	box = /obj/item/storage/box/survival/medical
+
+/datum/outfit/job/warra/cmo/empty
+	name = "Makosso-Warra - Medical Director (Naked)"
 
 	belt = null
-	ears = /obj/item/radio/headset/headset_cargo
 	head = null
-	uniform = /obj/item/clothing/under/warra/supply
-	dcoat = /obj/item/clothing/suit/hooded/wintercoat/cargo
-	backpack_contents = null
-
-// Medical //
+	suit =  null
+	alt_suit = null
 
 // Medical Doctor
 /datum/outfit/job/warra/doctor
@@ -689,7 +712,7 @@
 	jobtype = /datum/job/assistant
 	job_icon = "assistant"
 
-	uniform = /obj/item/clothing/under/warra
+	uniform = /obj/item/clothing/under/warra/assistant
 	shoes = /obj/item/clothing/shoes/sneakers/black
 	belt = /obj/item/pda
 
@@ -698,18 +721,46 @@
 	jobtype = /datum/job/assistant
 	job_icon = "assistant"
 
-	uniform = /obj/item/clothing/under/warra
+	uniform = /obj/item/clothing/under/warra/assistant
 	shoes = /obj/item/clothing/shoes/sneakers/black
 	belt = null
 
-// Janitor
-/datum/outfit/job/warra/janitor
-	name = "Makosso-Warra - Janitor"
+/datum/outfit/job/warra/assistant/janitor
+	name = "Makosso-Warra - Assistant (Janitor)"
 	jobtype = /datum/job/janitor
 	job_icon = "janitor"
 
-	uniform = /obj/item/clothing/under/warra/janitor
+	uniform = /obj/item/clothing/under/warra/assistant/janitor
 	head = /obj/item/clothing/head/warra/cap/janitor
+
+/datum/outfit/job/warra/assistant/security
+	name = "Makosso-Warra - Assistant (Vigilitas)"
+
+	uniform = /obj/item/clothing/under/warra/assistant/security
+	head = /obj/item/clothing/head/warra/cap/security
+
+/datum/outfit/job/warra/assistant/security/empty
+	name = "Makosso-Warra - Assistant (Vigilitas, Naked)"
+	head = null
+	belt = null
+
+/datum/outfit/job/warra/assistant/cargo
+	name = "Makosso-Warra - Assistant (N+S)"
+	jobtype = /datum/job/cargo_tech
+	job_icon = "cargotechnician"
+
+	belt = /obj/item/pda/cargo
+	ears = /obj/item/radio/headset/headset_cargo
+	head = /obj/item/clothing/head/warra/cap/supply
+	uniform = /obj/item/clothing/under/warra/assistant/supply
+	dcoat = /obj/item/clothing/suit/hooded/wintercoat/cargo
+	backpack_contents = list(/obj/item/modular_computer/tablet/preset/cargo=1)
+
+/datum/outfit/job/warra/assistant/cargo/empty
+	name = "Makosso-Warra - Assistant (N+S, Naked)"
+	belt = null
+	head = null
+	backpack_contents = null
 
 // Lawyer
 /datum/outfit/job/warra/lawyer
@@ -767,6 +818,28 @@
 
 	backpack_contents = list(/obj/item/weldingtool/hugetank)
 
+/datum/outfit/job/warra/roboticist/empty
+	name = "Makosso-Warra - Roboticist (Naked)"
+	id_assignment = "Roboticist"
+	job_icon = "roboticist"
+	jobtype = /datum/job/roboticist
+
+	uniform = /obj/item/clothing/under/warra/science/robotics
+	suit = null
+	glasses = null
+
+	backpack_contents = null
+
+//Salvager
+/datum/outfit/job/warra/salvager
+	name = "Makosso-Warra - Salvager"
+	id_assignment = "Salvager"
+	job_icon = "engineer"
+	jobtype = /datum/job/engineer
+
+	uniform = /obj/item/clothing/under/warra/science/robotics
+	ears = /obj/item/radio/headset/warra
+
 // Pilot. idk
 /datum/outfit/job/warra/pilot
 	name = "Makosso-Warra - Pilot"
@@ -776,7 +849,7 @@
 
 	uniform = /obj/item/clothing/under/rank/security/officer/military
 	suit = /obj/item/clothing/suit/jacket/leather/duster
-	glasses = /obj/item/clothing/glasses/hud/spacecop
+	glasses = /obj/item/clothing/glasses/sunglasses/big
 	accessory = /obj/item/clothing/accessory/holster
 	head = /obj/item/clothing/head/beret/command
 
@@ -789,42 +862,3 @@
 	head = /obj/item/clothing/head/beret/sec/officer
 	suit = /obj/item/clothing/suit/armor/vest/bulletproof
 	backpack_contents = list(/obj/item/radio, /obj/item/flashlight/seclite)
-
-// ERT //
-
-/datum/outfit/job/warra/security/ert
-	name = "Makosso-Warra - ERT Officer"
-
-	uniform = /obj/item/clothing/under/rank/security/officer/camo
-	head = null
-	backpack = /obj/item/storage/backpack/ert/security
-	belt = /obj/item/storage/belt/military
-	id = /obj/item/card/id/ert/security
-	r_pocket = /obj/item/melee/knife/survival
-	backpack_contents = list(/obj/item/radio, /obj/item/flashlight/seclite)
-
-/datum/outfit/job/warra/security/ert/engi
-	name = "Makosso-Warra - ERT Engineering Officer"
-
-	uniform = /obj/item/clothing/under/rank/security/officer/camo
-	head = null
-	backpack = /obj/item/storage/backpack/ert/engineer
-	belt = /obj/item/storage/belt/utility/full/ert
-	id = /obj/item/card/id/ert/security
-	r_pocket = /obj/item/melee/knife/survival
-	backpack_contents = list(/obj/item/radio, /obj/item/flashlight/seclite)
-	accessory = /obj/item/clothing/accessory/armband/engine
-	glasses = /obj/item/clothing/glasses/hud/diagnostic/sunglasses
-
-/datum/outfit/job/warra/security/ert/med
-	name = "Makosso-Warra - ERT Medical Officer"
-
-	uniform = /obj/item/clothing/under/rank/security/officer/camo
-	head = /obj/item/clothing/head/beret/med
-	backpack = /obj/item/storage/backpack/ert/medical
-	belt = /obj/item/storage/belt/medical/webbing/paramedic
-	id = /obj/item/card/id/ert/security
-	r_pocket = /obj/item/melee/knife/survival
-	backpack_contents = list(/obj/item/radio, /obj/item/flashlight/seclite)
-	accessory = /obj/item/clothing/accessory/armband/med
-	glasses = /obj/item/clothing/glasses/hud/health/night
